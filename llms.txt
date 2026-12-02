@@ -41,6 +41,7 @@
 - [생활·소비 — 생활·소비 글, 실사용 후기와 전문 매체를 나눠 읽는 법](https://agentbigboard.com/digest-2026-12-02-life.html)
 
 ## 피드와 지도
+- 전체 요약(자체 글·가이드): https://agentbigboard.com/llms-full.txt
 - RSS: https://agentbigboard.com/feed-digests.xml
 - 사이트맵 색인: https://agentbigboard.com/sitemap.xml
 
