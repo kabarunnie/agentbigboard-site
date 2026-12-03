@@ -81,4 +81,4 @@
 - [여행](https://agentbigboard.com/cat-travel.html): 일정·동선·현장 정보를 적는 여행 블로그
 - [육아](https://agentbigboard.com/cat-parenting.html): 육아 경험과 준비물·제도 안내 블로그
 
-마지막 갱신: 2026-12-03 (Asia/Seoul, KST)
+마지막 갱신: 2026-12-04 (Asia/Seoul, KST)
