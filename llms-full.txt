@@ -7,7 +7,11 @@
 자체 글은 공식 자료 링크를 함께 적고, 확인하지 못한 내용은 「미확인」으로 표시합니다. 투자 자문이 아닙니다.
 공식 주소: https://agentbigboard.com/  언어: 한국어(ko)  짧은 안내: https://agentbigboard.com/llms.txt
 
-## 자체 글 (9편, 최신순)
+## 자체 글 (10편, 최신순)
+
+### [클로드 처음 쓰는 법: 가입부터 파일 올리기, 무료 한도까지](https://agentbigboard.com/article-claude-start-free-2026-12.html)
+- 2026-12-04 · AI·테크
+- 요약: 클로드(Claude) 가입 주소와 한국 지원 여부, 첫 질문 방법, 파일 업로드 한도를 공식 문서로 정리했습니다. Pro는 월 20달러·연 200달러이고, 무료 요금제의 메시지 수는 공개되어 있지 않습니다.
 
 ### [챗GPT 무료로 시작하기: 가입부터 첫 질문까지, 무료와 Plus 차이](https://agentbigboard.com/article-chatgpt-free-start-plus-2026-12.html)
 - 2026-12-02 · AI·테크
