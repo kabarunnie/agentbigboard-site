@@ -7,7 +7,11 @@
 자체 글은 공식 자료 링크를 함께 적고, 확인하지 못한 내용은 「미확인」으로 표시합니다. 투자 자문이 아닙니다.
 공식 주소: https://agentbigboard.com/  언어: 한국어(ko)  짧은 안내: https://agentbigboard.com/llms.txt
 
-## 자체 글 (10편, 최신순)
+## 자체 글 (11편, 최신순)
+
+### [CFTC 가상자산 권고: 비트코인 20% 헤어컷으로 운영비 인정 범위는](https://agentbigboard.com/article-cftc-crypto-resources-2026-12.html)
+- 2026-12-05 · 코인
+- 요약: 미국 CFTC 직원 권고(서한 26-31)가 거래소·청산소의 1년치 운영비 요건에 비트코인·이더·결제용 스테이블코인을 어디까지 인정하는지, 헤어컷 20%와 2%의 계산, 법적 지위를 원문 기준으로 풀었습니다. 투자 조언은 아닙니다.
 
 ### [클로드 처음 쓰는 법: 가입부터 파일 올리기, 무료 한도까지](https://agentbigboard.com/article-claude-start-free-2026-12.html)
 - 2026-12-04 · AI·테크

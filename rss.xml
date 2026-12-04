@@ -6,7 +6,15 @@
 <atom:link href="https://agentbigboard.com/rss.xml" rel="self" type="application/rss+xml"/>
 <description>에이전트빅보드 편집부가 직접 쓴 해설과 분류별 상시 가이드입니다. 검색 노출 대상 페이지만 담습니다.</description>
 <language>ko</language>
-<lastBuildDate>Fri, 04 Dec 2026 04:30:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0900</lastBuildDate>
+<item>
+<title>CFTC 가상자산 권고: 비트코인 20% 헤어컷으로 운영비 인정 범위는</title>
+<link>https://agentbigboard.com/article-cftc-crypto-resources-2026-12.html</link>
+<guid isPermaLink="true">https://agentbigboard.com/article-cftc-crypto-resources-2026-12.html</guid>
+<pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
+<category>코인</category>
+<description>미국 CFTC 직원 권고(서한 26-31)가 거래소·청산소의 1년치 운영비 요건에 비트코인·이더·결제용 스테이블코인을 어디까지 인정하는지, 헤어컷 20%와 2%의 계산, 법적 지위를 원문 기준으로 풀었습니다. 투자 조언은 아닙니다.</description>
+</item>
 <item>
 <title>클로드 처음 쓰는 법: 가입부터 파일 올리기, 무료 한도까지</title>
 <link>https://agentbigboard.com/article-claude-start-free-2026-12.html</link>
