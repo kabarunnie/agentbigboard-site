@@ -6,7 +6,15 @@
 <atom:link href="https://agentbigboard.com/rss.xml" rel="self" type="application/rss+xml"/>
 <description>에이전트빅보드 편집부가 직접 쓴 해설과 분류별 상시 가이드입니다. 검색 노출 대상 페이지만 담습니다.</description>
 <language>ko</language>
-<lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0900</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0900</lastBuildDate>
+<item>
+<title>챗GPT 클로드 차이: 무료 한도와 월 20달러 요금, 상황별로 고르는 법</title>
+<link>https://agentbigboard.com/article-chatgpt-vs-claude-choose-2026-12.html</link>
+<guid isPermaLink="true">https://agentbigboard.com/article-chatgpt-vs-claude-choose-2026-12.html</guid>
+<pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
+<category>AI·테크</category>
+<description>챗GPT(ChatGPT)와 클로드(Claude) 중 무엇을 먼저 쓸지, 무료 한도와 파일 업로드, 유료 요금을 공식 페이지 숫자로 나란히 놓고 상황별로 골랐습니다. 월 결제는 둘 다 20달러이고, 연간 결제는 클로드에만 있습니다.</description>
+</item>
 <item>
 <title>CFTC 가상자산 권고: 비트코인 20% 헤어컷으로 운영비 인정 범위는</title>
 <link>https://agentbigboard.com/article-cftc-crypto-resources-2026-12.html</link>

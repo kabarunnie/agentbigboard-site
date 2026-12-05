@@ -7,7 +7,11 @@
 자체 글은 공식 자료 링크를 함께 적고, 확인하지 못한 내용은 「미확인」으로 표시합니다. 투자 자문이 아닙니다.
 공식 주소: https://agentbigboard.com/  언어: 한국어(ko)  짧은 안내: https://agentbigboard.com/llms.txt
 
-## 자체 글 (11편, 최신순)
+## 자체 글 (12편, 최신순)
+
+### [챗GPT 클로드 차이: 무료 한도와 월 20달러 요금, 상황별로 고르는 법](https://agentbigboard.com/article-chatgpt-vs-claude-choose-2026-12.html)
+- 2026-12-06 · AI·테크
+- 요약: 챗GPT(ChatGPT)와 클로드(Claude) 중 무엇을 먼저 쓸지, 무료 한도와 파일 업로드, 유료 요금을 공식 페이지 숫자로 나란히 놓고 상황별로 골랐습니다. 월 결제는 둘 다 20달러이고, 연간 결제는 클로드에만 있습니다.
 
 ### [CFTC 가상자산 권고: 비트코인 20% 헤어컷으로 운영비 인정 범위는](https://agentbigboard.com/article-cftc-crypto-resources-2026-12.html)
 - 2026-12-05 · 코인
