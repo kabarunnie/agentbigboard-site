@@ -1,35 +1,12 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="google-site-verification" content="sATEfTNDdsAA3GR6Jzs2jaLGeAOemjr-Lnn2Npl2b-c">
-  <meta name="naver-site-verification" content="8513fb49a41ecbf1fe2b807b5bea7cb23cbbb227">
-  <title>이슈: GPU — 에이전트빅보드</title>
-  <meta name="description" content="GPU를 여러 채널에서 어떻게 다루는지 비교합니다.">
-  <meta name="robots" content="noindex, follow">
-  <link rel="canonical" href="https://agentbigboard.com/cluster-gpu.html">
-  <link rel="alternate" hreflang="ko" href="https://agentbigboard.com/cluster-gpu.html">
-  <link rel="alternate" hreflang="x-default" href="https://agentbigboard.com/cluster-gpu.html">
-  <link rel="alternate" type="application/rss+xml" title="에이전트빅보드 자체 해설" href="https://agentbigboard.com/rss.xml">
-  <meta property="og:title" content="이슈: GPU — 에이전트빅보드">
-  <meta property="og:description" content="GPU를 여러 채널에서 어떻게 다루는지 비교합니다.">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="ko_KR">
-  <meta property="og:site_name" content="에이전트빅보드">
-  <meta property="og:url" content="https://agentbigboard.com/cluster-gpu.html">
-  <meta property="og:image" content="https://agentbigboard.com/assets/og.png">
-  <meta property="og:image:alt" content="에이전트빅보드">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="이슈: GPU — 에이전트빅보드">
-  <meta name="twitter:description" content="GPU를 여러 채널에서 어떻게 다루는지 비교합니다.">
-  <meta name="twitter:image" content="https://agentbigboard.com/assets/og.png">
-  <link rel="icon" href="https://agentbigboard.com/favicon-96.png" type="image/png" sizes="96x96">
-  <link rel="apple-touch-icon" href="https://agentbigboard.com/apple-touch-icon.png" sizes="180x180">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="stylesheet" href="./assets/style.css">
-  <script type="application/ld+json">[{"@type":"Organization","@id":"https://agentbigboard.com/#organization","name":"에이전트빅보드","alternateName":"AgentBigBoard","url":"https://agentbigboard.com/","logo":{"@type":"ImageObject","url":"https://agentbigboard.com/favicon-512.png","width":512,"height":512},"description":"네이버 블로그와 해외 개인·공식 블로그에서 고른 사람의 글을 제목·소개·원문 링크로 모았습니다. 누구를 왜 골랐는지도 공개합니다.","inLanguage":"ko","sameAs":["https://github.com/kabarunnie/agentbigboard-site"]},{"@type":"WebSite","@id":"https://agentbigboard.com/#website","name":"에이전트빅보드","alternateName":"agentbigboard","url":"https://agentbigboard.com/","description":"네이버 블로그와 해외 개인·공식 블로그에서 고른 사람의 글을 제목·소개·원문 링크로 모았습니다. 누구를 왜 골랐는지도 공개합니다.","inLanguage":"ko","publisher":{"@id":"https://agentbigboard.com/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://agentbigboard.com/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"에이전트빅보드","item":"https://agentbigboard.com/"},{"@type":"ListItem","position":2,"name":"이슈","item":"https://agentbigboard.com/issues.html"},{"@type":"ListItem","position":3,"name":"GPU","item":"https://agentbigboard.com/cluster-gpu.html"}]}]</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이동했습니다 — 에이전트빅보드</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://agentbigboard.com/">
+<meta http-equiv="refresh" content="0; url=https://agentbigboard.com/">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GFBK8J322P"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -39,54 +16,6 @@
   </script>
 </head>
 <body>
-  
-  <header class="top">
-    <a class="logo" href="/" aria-label="에이전트빅보드"><span class="wordmark">에이전트<span class="wm-accent">빅보드</span></span></a>
-    <div class="top-actions">
-      <a class="top-link" href="./articles.html">자체 해설</a>
-      <button type="button" class="icon-btn" id="searchBtn">검색</button>
-      <button type="button" class="icon-btn" id="themeBtn">어둡게</button>
-    </div>
-  </header>
-  <div class="search-panel" id="searchPanel" hidden>
-    <form id="searchForm" class="search" role="search" action="/" method="get">
-      <label class="sr-only" for="q">검색</label>
-      <input id="q" name="q" type="search" placeholder="사람이나 글 제목을 찾습니다" autocomplete="off">
-    </form>
-  </div>
-  <div class="wrap">
-    <nav class="crumbs" aria-label="breadcrumb"><a href="/">에이전트빅보드</a> <span>/</span> <a href="./issues.html">이슈</a> <span>/</span> <a href="./cluster-gpu.html">GPU</a></nav>
-    <div class="layout">
-      <main class="main"><div class="page"><h1>이슈 비교: GPU</h1><p class="lead">같은 주제를 다른 창구가 어떻게 다루는지 견줍니다. 원문을 합쳐 옮기지 않습니다.</p><div class="prose"><p>「GPU」를 같은 시기에 다루는 채널이 9곳 있습니다. 토큰포스트 공식 채널(국내), 벤처스퀘어(국내), TNBfolio(국내), 네이버 D2(국내), 플래텀(국내), TechCrunch AI(해외), GeekNews(국내), 블록미디어(국내) 등입니다. 이 페이지는 원문을 합쳐 옮기지 않습니다. 한 채널의 제목만 보지 말고, 국내 해설과 해외 1차 글·공식 자료를 나눠 연 뒤에야 이슈의 무게를 가늠할 수 있습니다. 숫자가 필요하면 각 원문으로 가십시오.</p></div><div class="cards"><article class="card" data-origin="국내"><p class="meta"><a href="./channel-tokenpost_kr.html">토큰포스트 공식 채널</a> <span>국내</span> · <time>2026-12-06 18:19 KST</time></p><h3><a href="./post-1d40413b3c20910d1f38d98c7ff3547d62f44232.html">슈크렐리, 타원곡선 키 해독에 331억원 주장</a></h3><p class="excerpt">익명 제보에 제시된 GPU 사용 기간은 이후 정정됐다. 슈크렐리, 타원곡선 키 해독에 331억원 주장 비트코인(BTC) 서명에 쓰이는 곡선이 공격 대상이라는 설명은 없었다.</p><p><a href="https://t.me/tokenpost_kr/151867">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-tokenpost_kr.html">토큰포스트 공식 채널</a> <span>국내</span> · <time>2026-12-06 09:52 KST</time></p><h3><a href="./post-f94b112a3cddef6281e2deb5652564cc1c059a0b.html">비트코인 양자내성 거래 ‘20초’, 블록 확정과 별개</a></h3><p class="excerpt">에스프레소 시스템즈의 이전 빌드 M3 GPU 시험에서 탐색 시간은 10.1~23.0초였다. 최적화 빌드 예상 시간은 공식 벤치마크 안에서도 24초와 26초로 다르게 제시됐다.</p><p><a href="https://t.me/tokenpost_kr/151772">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-tokenpost_kr.html">토큰포스트 공식 채널</a> <span>국내</span> · <time>2026-12-05 03:32 KST</time></p><h3><a href="./post-9bc804cb135f55c04769bd300db71cfa2fe148ba.html">엔비디아( $NVDA ), GPU 효율 지표 ‘TFU’ 공개</a></h3><p class="excerpt">엔비디아 자체 검증에서 GB200 GPU 6144개를 약 30일간 측정한 결과, TFU와 애플리케이션 보고 MFU의 평균 차이는 1%포인트 이내였다.</p><p><a href="https://t.me/tokenpost_kr/151393">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-venturesquare_rss.html">벤처스퀘어</a> <span>국내</span> · <time>2026-12-04 19:03 KST</time></p><h3><a href="./post-bfd4436cd0827d9dd0695e74f91de7f159afae3a.html">노타, 아마존 초거대 AI 모델 ‘에르고’ 경량화…B200 GPU 8장서 4장으로</a></h3><p class="excerpt">AI 추론 효율화 기업 노타가 아마존의 1조1000억 매개변수 초거대 AI 모델 ‘에르고’에 자체 비균일 프루닝 기술을 적용했다.</p><p><a href="https://www.venturesquare.net/1134216/">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-TNBfolio.html">TNBfolio</a> <span>국내</span> · <time>2026-12-04 18:43 KST</time></p><h3><a href="./post-9a0cf99678350fa19949ec3d25aab9a2e8ad830a.html">속보: 미국의 신규 반도체 수출 규제로 아시아 AI 데이터센터 대출에 제동이 걸리고 있다.</a></h3><p class="excerpt">인도네시아 네오클라우드 기업 Zankore는 지난 9월 엔비디아 GPU 인프라 구축을 위해 최대 31억 달러 규모의 선순위 대출 계약을 맺었다. 은행들은 일부 AI 인프라 기업이 필요한 미국 라이선스를 받지 못할 가능성을 따지며 차주 심사를 강화하고 있고, 대출 신디케이션 일정도 늦어지고 있다.</p><p><a href="https://t.me/TNBfolio/72246">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-naver_d2.html">네이버 D2</a> <span>국내</span> · <time>2026-12-04 14:25 KST</time></p><h3><a href="./post-9d57f7c619c9aa10b80d92a49803766632432507.html">JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기</a></h3><p class="excerpt">워밍업은 4.7배 빨라졌고 오브젝트 스토리지 읽기는 85% 줄었습니다. AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다.</p><p><a href="https://d2.naver.com/helloworld/9583491">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-platum_rss.html">플래텀</a> <span>국내</span> · <time>2026-12-04 10:40 KST</time></p><h3><a href="./post-7af452b0ad626035c45770e6cd076d65a7864fdc.html">아마존 초거대 AI ‘에르고’ 구동 GPU 절반으로, 노타 자체 최적화 결과 공개</a></h3><p class="excerpt">에르고는 아마존이 지난 1일 공개한 매개변수 1조1000억 개 규모의 모델로, 노타는 공개 사흘 만에 최적화 결과를 내놨다. AI 추론 효율화 기업 노타가 아마존의 초거대 AI 모델 ‘에르고(Amazon Ergo)’를 구동하는 데 필요한 GPU를 절반으로 줄였다고 4일 밝혔다.</p><p><a href="https://platum.kr/archives/300261?utm_source=rss&amp;#038;utm_medium=rss&amp;#038;utm_campaign=%25ec%2595%2584%25eb%25a7%2588%25ec%25a1%25b4-%25ec%25b4%2588%25ea%25b1%25b0%25eb%258c%2580-ai-%25ec%2597%2590%25eb%25a5%25b4%25ea%25b3%25a0-%25ea%25b5%25ac%25eb%258f%2599-gpu-%25ec%25a0%2588%25eb%25b0%2598%25ec%259c%25bc%25eb%25a1%259c-%25eb%2585%25b8%25ed%2583%2580-%25ec%259e%2590%25ec%25b2%25b4-%25ec%25b5%259c">원문</a></p></article><article class="card" data-origin="해외"><p class="meta"><a href="./channel-ow_techcrunch_ai.html">TechCrunch AI</a> <span>해외</span> · <time>2026-12-04 04:59 KST</time></p><h3><a href="./post-2f01dcfd4dcdded15f3a164642149c86ec351850.html">The most important indicator in AI hasn’t turned red yet</a></h3><p class="excerpt">Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.</p><p><a href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-geeknews.html">GeekNews</a> <span>국내</span> · <time>2026-12-04 04:40 KST</time></p><h3><a href="./post-fcf0a65125e013faeb128de5fdb21d048e3e267c.html">Prelude 9B - 유럽의 개방형 모델</a></h3><p class="excerpt">다만 어닐링 단계 데이터는 아직 패키징 중이며, 지시 학습 모델도 준비 중임 유럽 슈퍼컴퓨터 Leonardo 에서 GPU 1,024개로 약 10조 토큰을 학습함. OpenEuroLLM 이 첫 공식 모델 Prelude 9B를 공개함.</p><p><a href="#">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-blockmedia.html">블록미디어</a> <span>국내</span> · <time>2026-12-03 10:46 KST</time></p><h3><a href="./post-1f2882bb9b45560d79732b3f41a8da5a40dca680.html">유에스디에이아이 11월 결산…핵심 인재 2명 영입·코벡스에 3800만달러 금융 약정</a></h3><p class="excerpt">온체인 기반 그래픽처리장치(GPU) 담보대출 인프라를 구축하는 유에스디에이아이( USD.AI )가 금융 전문가 2명을 영입하고 코벡스에 3800만달러 규모의 금융 지원을 약정했다. 유에스디에이아이 11월 결산…핵심 인재 2명 영입·코벡스에 3800만달러 금융 약정</p><p><a href="https://t.me/blockmedia/118640">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-geeknews.html">GeekNews</a> <span>국내</span> · <time>2026-12-03 09:43 KST</time></p><h3><a href="./post-9c2870deb7dd1d3a88043ec3f0732968f2700cc0.html">Nvidia, SpaceX와 협력해 데이터센터 우주 발사 추진</a></h3><p class="excerpt">Nvidia가 SpaceX와 공동 설계한 우주용 AI 시스템 Kyber Galaxy 를 공개함. 태양광으로 구동하는 Starmind 위성에 탑재해 2027년 발사 할 계획임 지상용 Vera Rubin NVL72의 약 3분의 1 크기 에 Rubin GPU 72개와 Vera CPU 36개를 담음.</p><p><a href="#">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-dealsite.html">딜사이트 블로그</a> <span>국내</span> · <time>2026-12-03 06:55 KST</time></p><h3><a href="./post-e241e28b0382b69d60e50eee98b60061a4b5f47c.html">[엔비디아發 투자 파장] GPU 확보했지만…AI데이터센터, 장기 고객 유치 &#x27;전쟁&#x27;</a></h3><p class="excerpt">엔비디아 손잡은 네이버·SKT…추가 수주·비용 절감 과제 국내 인공지능(AI) 데이터센터 사업의 무게중심이 그래픽처리장치(GPU) 확보에서 고객 유치로 이동하고 있습니다. 젠슨 황 엔비디아 최고경영자(CEO)의 복귀로 GPU 조달과 AI 생태계에 대한 자금 공급 불확실성은 일부 완화됐습니다.</p><p><a href="https://blog.naver.com/dealsite/224502122645?fromRss=true&amp;trackingCode=rss">원문</a></p></article></div></div></main>
-      
-    <aside class="drawer" data-drawer>
-      <h2>내 서랍</h2>
-      <p>담아 둔 사람과 아직 안 읽은 글을 이 기기에서만 모읍니다. 서버로 보내지 않습니다.</p>
-      <a class="btn-block" href="./my.html">서랍 열기</a>
-      <div class="drawer-stats">
-        <span><strong data-saved-count>0</strong>글</span>
-        <span><strong data-unread-count>0</strong>안 읽음</span>
-      </div>
-    </aside>
-    
-    </div>
-  </div>
-  <footer class="footer">
-    <div class="footer-inner">
-      <p class="tagline">에이전트빅보드 · 네임드 블로거 글, 고른 이유와 함께</p>
-      <nav>
-        <a href="./about.html">소개</a>
-        <a href="./criteria.html">선정 기준</a>
-        <a href="./guides.html">가이드</a>
-        <a href="./digests.html">오늘 읽을 글</a>
-        <a href="./articles.html">자체 해설</a>
-        <a href="./privacy.html">개인정보</a>
-        <a href="./terms.html">이용약관</a>
-        <a href="./contact.html">문의</a>
-      </nav>
-      <p>공개 페이지에는 제목과 짧은 소개, 원문 링크, 그리고 에이전트빅보드가 직접 쓴 해설만 있습니다. 원문 전문은 올리지 않습니다. 현재 광고는 없으며, 향후 Google 애드센스 광고가 게재될 수 있습니다. 자세한 내용은 <a href="./privacy.html">개인정보처리방침</a>을 봅니다.</p>
-    </div>
-  </footer>
-  <script src="./assets/app.js"></script>
+<p>이 이슈 묶음은 이동했습니다. <a href="https://agentbigboard.com/">이동하기</a></p>
 </body>
 </html>
