@@ -6,7 +6,15 @@
 <atom:link href="https://agentbigboard.com/rss.xml" rel="self" type="application/rss+xml"/>
 <description>에이전트빅보드 편집부가 직접 쓴 해설과 분류별 상시 가이드입니다. 검색 노출 대상 페이지만 담습니다.</description>
 <language>ko</language>
-<lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0900</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0900</lastBuildDate>
+<item>
+<title>챗GPT 클로드 학습 끄기: 내 대화가 AI 학습에 쓰이지 않게 설정하는 법</title>
+<link>https://agentbigboard.com/article-ai-chat-training-off-2026-12.html</link>
+<guid isPermaLink="true">https://agentbigboard.com/article-ai-chat-training-off-2026-12.html</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+<category>AI·테크</category>
+<description>챗GPT(ChatGPT)와 클로드(Claude)에서 내 대화를 AI 학습에 쓰지 않게 하는 설정 위치와 임시 모드의 차이를 공식 도움말로 정리했습니다. 챗GPT는 개인 계정에서 기본으로 켜져 있고, 클로드 기본값은 문서에서 찾지 못했습니다.</description>
+</item>
 <item>
 <title>챗GPT 클로드 차이: 무료 한도와 월 20달러 요금, 상황별로 고르는 법</title>
 <link>https://agentbigboard.com/article-chatgpt-vs-claude-choose-2026-12.html</link>
