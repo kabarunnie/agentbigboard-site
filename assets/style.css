@@ -1945,3 +1945,20 @@ html[data-theme="dark"] .articles-row:focus-visible {
   .articles-row-title { font-size: 1.06rem; line-height: 1.55; }
   .articles-row-desc { font-size: 14px; line-height: 1.7; }
 }
+
+/* 지시서 1207: 모바일(≤860px) 심층 리포트 카드는 가로 스크롤 대신 세로로 쌓아 제목이 한 글자씩 꺾이지 않게 한다. */
+@media (max-width: 860px) {
+  .own-cards-home { display: grid !important; grid-template-columns: 1fr !important; overflow: visible; gap: 8px; padding: 0 0 6px; scroll-snap-type: none; }
+  .own-cards-home > li { flex: none; width: auto; max-width: none; }
+  .own-cards-home > li:nth-child(n+3) { display: none; }
+  .home-feed .own-cards-home .own-card, .cat-feed .own-cards-home .own-card { grid-template-columns: 72px minmax(0, 1fr) !important; height: auto; }
+  .home-feed .own-cards-home .own-card-thumb, .cat-feed .own-cards-home .own-card-thumb { height: 72px; }
+  .home-feed .own-cards-home .own-card-thumb img, .cat-feed .own-cards-home .own-card-thumb img { width: 72px; height: 72px; max-height: 72px; }
+  .own-card-title { font-size: 15px; }
+}
+@media (max-width: 860px) {
+  .home-feed .own-cards-home .own-card:not(:has(.own-card-thumb)),
+  .cat-feed .own-cards-home .own-card:not(:has(.own-card-thumb)) { grid-template-columns: minmax(0, 1fr) !important; }
+  .home-feed .own-cards-home .own-card:not(:has(.own-card-thumb)) .own-card-body,
+  .cat-feed .own-cards-home .own-card:not(:has(.own-card-thumb)) .own-card-body { padding: 12px 14px; }
+}
