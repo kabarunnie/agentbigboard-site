@@ -327,7 +327,7 @@
 <priority>0.7</priority>
 <image:image>
 <image:loc>https://agentbigboard.com/static/avatars/aidailykr.jpg</image:loc>
-<image:title>AI 데일리 뉴스 채널</image:title>
+<image:title>aidailykr</image:title>
 </image:image>
 </url>
 <url>
@@ -468,7 +468,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-cryptoquant_official.html</loc>
-<lastmod>2026-12-04</lastmod>
+<lastmod>2026-12-07</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 <image:image>
@@ -702,7 +702,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-ow_housingwire.html</loc>
-<lastmod>2026-12-06</lastmod>
+<lastmod>2026-12-07</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 <image:image>
@@ -928,7 +928,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-ohtoeic.html</loc>
-<lastmod>2026-12-06</lastmod>
+<lastmod>2026-12-07</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 <image:image>
@@ -1030,7 +1030,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-calmwaves.html</loc>
-<lastmod>2026-12-01</lastmod>
+<lastmod>2026-12-07</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 <image:image>
