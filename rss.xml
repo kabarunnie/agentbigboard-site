@@ -6,7 +6,15 @@
 <atom:link href="https://agentbigboard.com/rss.xml" rel="self" type="application/rss+xml"/>
 <description>에이전트빅보드 편집부가 직접 쓴 해설과 분류별 상시 가이드입니다. 검색 노출 대상 페이지만 담습니다.</description>
 <language>ko</language>
-<lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0900</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 12:28:00 +0900</lastBuildDate>
+<item>
+<title>AI 보안 위협과 미국 보안주: 양자내성 암호와 실적</title>
+<link>https://agentbigboard.com/article-ai-security-stocks-2026-12.html</link>
+<guid isPermaLink="true">https://agentbigboard.com/article-ai-security-stocks-2026-12.html</guid>
+<pubDate>Mon, 07 Dec 2026 12:28:00 +0900</pubDate>
+<category>주식</category>
+<description>11~12월 AI 보안 공식 발표·사고, 에이전트 권한 방어, 양자내성 암호 전환 권고, 미국 보안주 7곳 실적을 1차 출처로 정리했습니다. 크라우드스트라이크는 지스케일러 인수 계약을 체결했고 아직 종결 전입니다.</description>
+</item>
 <item>
 <title>챗GPT 클로드 학습 끄기: 내 대화가 AI 학습에 쓰이지 않게 설정하는 법</title>
 <link>https://agentbigboard.com/article-ai-chat-training-off-2026-12.html</link>

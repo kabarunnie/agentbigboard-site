@@ -7,7 +7,11 @@
 자체 글은 공식 자료 링크를 함께 적고, 확인하지 못한 내용은 「미확인」으로 표시합니다. 투자 자문이 아닙니다.
 공식 주소: https://agentbigboard.com/  언어: 한국어(ko)  짧은 안내: https://agentbigboard.com/llms.txt
 
-## 자체 글 (13편, 최신순)
+## 자체 글 (14편, 최신순)
+
+### [AI 보안 위협과 미국 보안주: 양자내성 암호와 실적](https://agentbigboard.com/article-ai-security-stocks-2026-12.html)
+- 2026-12-07 · 주식
+- 요약: 11~12월 AI 보안 공식 발표·사고, 에이전트 권한 방어, 양자내성 암호 전환 권고, 미국 보안주 7곳 실적을 1차 출처로 정리했습니다. 크라우드스트라이크는 지스케일러 인수 계약을 체결했고 아직 종결 전입니다.
 
 ### [챗GPT 클로드 학습 끄기: 내 대화가 AI 학습에 쓰이지 않게 설정하는 법](https://agentbigboard.com/article-ai-chat-training-off-2026-12.html)
 - 2026-12-07 · AI·테크
