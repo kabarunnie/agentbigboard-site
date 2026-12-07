@@ -2000,11 +2000,11 @@ html[data-theme="dark"] .articles-row:focus-visible {
 .hc-lead .hc-title { font-size: 30px; line-height: 1.35; }
 .hc-lead .hc-desc { font-size: 16px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 /* 오른쪽 작은 카드 + 목록 */
-.hc-side, .hc-row { border-left: 4px solid var(--hc); padding: 14px 18px 14px 16px; gap: 6px; justify-content: center; }
+.hc-side, .hc-row { padding: 14px 18px; gap: 6px; justify-content: center; }
 .hc-top { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-width: 0; }
 .hc-side .hc-title { font-size: 17px; line-height: 1.45; }
 .hc-side .hc-desc { display: none; }
-.hc-row { padding: 14px 18px 14px 16px; }
+.hc-row { padding: 14px 18px; }
 .hc-row .hc-top { flex-direction: row; align-items: baseline; gap: 10px; }
 .hc-row .hc-title { font-size: 18px; line-height: 1.45; }
 .hc-row .hc-desc { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
