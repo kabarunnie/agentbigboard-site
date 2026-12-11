@@ -1,12 +1,35 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>이동했습니다 — 에이전트빅보드</title>
-<meta name="robots" content="noindex, follow">
-<link rel="canonical" href="https://agentbigboard.com/">
-<meta http-equiv="refresh" content="0; url=https://agentbigboard.com/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="sATEfTNDdsAA3GR6Jzs2jaLGeAOemjr-Lnn2Npl2b-c">
+  <meta name="naver-site-verification" content="8513fb49a41ecbf1fe2b807b5bea7cb23cbbb227">
+  <title>이슈: gemini — 에이전트빅보드</title>
+  <meta name="description" content="gemini를 여러 채널에서 어떻게 다루는지 비교합니다.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://agentbigboard.com/cluster-gemini.html">
+  <link rel="alternate" hreflang="ko" href="https://agentbigboard.com/cluster-gemini.html">
+  <link rel="alternate" hreflang="x-default" href="https://agentbigboard.com/cluster-gemini.html">
+  <link rel="alternate" type="application/rss+xml" title="에이전트빅보드 자체 해설" href="https://agentbigboard.com/rss.xml">
+  <meta property="og:title" content="이슈: gemini — 에이전트빅보드">
+  <meta property="og:description" content="gemini를 여러 채널에서 어떻게 다루는지 비교합니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="에이전트빅보드">
+  <meta property="og:url" content="https://agentbigboard.com/cluster-gemini.html">
+  <meta property="og:image" content="https://agentbigboard.com/assets/og.png">
+  <meta property="og:image:alt" content="에이전트빅보드">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="이슈: gemini — 에이전트빅보드">
+  <meta name="twitter:description" content="gemini를 여러 채널에서 어떻게 다루는지 비교합니다.">
+  <meta name="twitter:image" content="https://agentbigboard.com/assets/og.png">
+  <link rel="icon" href="https://agentbigboard.com/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="https://agentbigboard.com/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="application/ld+json">[{"@type":"Organization","@id":"https://agentbigboard.com/#organization","name":"에이전트빅보드","alternateName":"AgentBigBoard","url":"https://agentbigboard.com/","logo":{"@type":"ImageObject","url":"https://agentbigboard.com/favicon-512.png","width":512,"height":512},"description":"네이버 블로그와 해외 개인·공식 블로그에서 고른 사람의 글을 제목·소개·원문 링크로 모았습니다. 누구를 왜 골랐는지도 공개합니다.","inLanguage":"ko","sameAs":["https://github.com/kabarunnie/agentbigboard-site"]},{"@type":"WebSite","@id":"https://agentbigboard.com/#website","name":"에이전트빅보드","alternateName":"agentbigboard","url":"https://agentbigboard.com/","description":"네이버 블로그와 해외 개인·공식 블로그에서 고른 사람의 글을 제목·소개·원문 링크로 모았습니다. 누구를 왜 골랐는지도 공개합니다.","inLanguage":"ko","publisher":{"@id":"https://agentbigboard.com/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://agentbigboard.com/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"에이전트빅보드","item":"https://agentbigboard.com/"},{"@type":"ListItem","position":2,"name":"이슈","item":"https://agentbigboard.com/issues.html"},{"@type":"ListItem","position":3,"name":"gemini","item":"https://agentbigboard.com/cluster-gemini.html"}]}]</script>
   <script>
     (function () {
       var h = location.hostname;
@@ -22,6 +45,54 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2019101622583347" crossorigin="anonymous"></script>
 </head>
 <body>
-<p>이 이슈 묶음은 이동했습니다. <a href="https://agentbigboard.com/">이동하기</a></p>
+  
+  <header class="top">
+    <a class="logo" href="/" aria-label="에이전트빅보드"><span class="wordmark">에이전트<span class="wm-accent">빅보드</span></span></a>
+    <div class="top-actions">
+      <a class="top-link" href="./articles.html">심층 리포트</a>
+      <button type="button" class="icon-btn" id="searchBtn">검색</button>
+      <button type="button" class="icon-btn" id="themeBtn">어둡게</button>
+    </div>
+  </header>
+  <div class="search-panel" id="searchPanel" hidden>
+    <form id="searchForm" class="search" role="search" action="/" method="get">
+      <label class="sr-only" for="q">검색</label>
+      <input id="q" name="q" type="search" placeholder="사람이나 글 제목을 찾습니다" autocomplete="off">
+    </form>
+  </div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">에이전트빅보드</a> <span>/</span> <a href="./issues.html">이슈</a> <span>/</span> <a href="./cluster-gemini.html">gemini</a></nav>
+    <div class="layout">
+      <main class="main"><div class="page"><h1>이슈 비교: gemini</h1><p class="lead">같은 주제를 다른 창구가 어떻게 다루는지 견줍니다. 원문을 합쳐 옮기지 않습니다.</p><div class="prose"><p>「gemini」를 같은 시기에 다루는 채널이 7곳 있습니다. AI_Innovation_Studio(국내), GeekNews(국내), TechCrunch AI(해외), 정성욱의 AI 일잘법(국내), Latent Space(해외), AI MASTERS(국내), Google AI Blog(해외)입니다. 이 페이지는 원문을 합쳐 옮기지 않습니다. 한 채널의 제목만 보지 말고, 국내 해설과 해외 1차 글·공식 자료를 나눠 연 뒤에야 이슈의 무게를 가늠할 수 있습니다. 숫자가 필요하면 각 원문으로 가십시오.</p></div><div class="cards"><article class="card" data-origin="국내"><p class="meta"><a href="./channel-aiinnovationstudio.html">AI_Innovation_Studio</a> <span>국내</span> · <time>2026-12-11 11:10 KST</time></p><h3><a href="./post-5db026fbfd5e571bb707f7d2450e28f425283cbb.html">Google Drive 자료로 프레젠테이션을 만드는 Gemini</a></h3><p class="excerpt">Google Slides의 Gemini를 활용하면 Drive에 저장된 문서와 데이터를 바탕으로 편집 가능한 프레젠테이션을 만들 수 있습니다. 활용 방법은 간단합니다. Google Slides에서 새 프레젠테이션을 열고 Ask Gemini를 선택합니다. 발표 주제와 대상, 목적, 원하는 슬라이드 수를 입력합니다.</p><p><a href="https://t.me/aiinnovationstudio/8753">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-aiinnovationstudio.html">AI_Innovation_Studio</a> <span>국내</span> · <time>2026-12-11 09:25 KST</time></p><h3><a href="./post-6bf7bc102153a3e0a67051d278207edc37dd86bb.html">구글 Gemini 4 Live, 첫 음성 응답이 0.39초로 빨라졌습니다</a></h3><p class="excerpt">3배 넘게 빠릅니다. 구글이 실시간 음성 모델 Gemini 4 Live를 내놨습니다. 말이 끝난 뒤 첫 음성이 나오기까지 0.39초로, 이전 Gemini 3.8 Live보다 짝 모델 Live Translate는 70개 이상 언어를 통역하고, 번역이 시작되기까지 대기를 3초 넘게에서 2초 미만으로 줄였습니다.</p><p><a href="https://t.me/aiinnovationstudio/8747">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-aiinnovationstudio.html">AI_Innovation_Studio</a> <span>국내</span> · <time>2026-12-11 09:03 KST</time></p><h3><a href="./post-c44b6a8c586b3524a3647a4bfaeda765dd0d9c39.html">Google이 음성을 글자로 바꾸는 모델 Gemini Transcribe 1과 Transcribe Live 1을 공개했습니다. Gemini API와 Goog…</a></h3><p class="excerpt">최대 8시간 분량의 오디오를 93개 언어로 처리하고, 단어별 타임스탬프와 화자 최대 8명 구분을 지원합니다. le AI Studio에서 오늘부터 쓸 수 있습니다. 이전 모델보다 약 30% 빠르다고 Google은 밝혔습니다. Transcribe Live 1은 실시간 음성 에이전트와 전화 통화용입니다.</p><p><a href="https://t.me/aiinnovationstudio/8734">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-geeknews.html">GeekNews</a> <span>국내</span> · <time>2026-12-11 04:40 KST</time></p><h3><a href="./post-92d9e6a2c7b710ed53477b900c34ffd133c6187e.html">Gemini Transcribe 1 - 정확도를 높인 음성 텍스트 변환 모델</a></h3><p class="excerpt">Google이 실시간 스트리밍용 Gemini Transcribe Live 1 과 장시간 녹음 일괄 처리용 Gemini Transcribe 1 을 출시함 외부 벤치마크에서 이전 모델보다</p><p><a href="#">원문</a></p></article><article class="card" data-origin="해외"><p class="meta"><a href="./channel-ow_techcrunch_ai.html">TechCrunch AI</a> <span>해외</span> · <time>2026-12-11 03:49 KST</time></p><h3><a href="./post-c1c673987a8c550fdecb3ca4e66ee5509b00d004.html">Gemini in Chrome can now automatically apply saved AI skills</a></h3><p class="excerpt">You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.</p><p><a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-temk5102.html">정성욱의 AI 일잘법</a> <span>국내</span> · <time>2026-12-11 03:45 KST</time></p><h3><a href="./post-888a6556f210e8212742aa08f671c8cabc68e83e.html">오늘의 AI 이슈: 삼성·구글·젠틀몬스터 AI 안경 출시 첫날 오픈런…화면 없이 귀로 듣는 Gemini, 회의 화이트보드 요약은 되고 예약 대행은 아직 (2026년 12월)</a></h3><p class="excerpt">국내에는 젠틀몬스터의 6가지 디자인에 색상을 달리한 16종이 65만~70만 원에 나왔습니다. 한눈에 보기 삼성전자와 구글, 젠틀몬스터가 함께 만든 AI 안경 &#x27;인텔리전트 아이웨어(Intelligent Eyewear)&#x27;가 12월 10일 한국과 미국에서 정식 출시됐습니다.</p><p><a href="https://blog.naver.com/temk5102/224511908355?fromRss=true&amp;trackingCode=rss">원문</a></p></article><article class="card" data-origin="해외"><p class="meta"><a href="./channel-ow_latentspace.html">Latent Space</a> <span>해외</span> · <time>2026-12-10 23:00 KST</time></p><h3><a href="./post-f83c5cc3b50be8c1952383ccbff20601ad2cfde9.html">Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</a></h3><p class="excerpt">We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.</p><p><a href="https://latent.space/p/decision-models-security/">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-aiinnovationstudio.html">AI_Innovation_Studio</a> <span>국내</span> · <time>2026-12-10 22:57 KST</time></p><h3><a href="./post-557194bdda661fb2d3991723fcc119da1e86e82f.html">📌 Google이 Gmail과 Docs 등 주요 업무 도구에 Gemini 에이전트를 전 세계 기업을 대상으로 도입했습니다.</a></h3><p class="excerpt">Gmail 내에서 클릭 한 번으로 이메일 초안 작성과 데이터 정리, 일정 조율 등 복잡한 다단계 업무를 수행할 수 있습니다. 관리자는 Anthropic의 Claude 모델을 활성화할 수 있으며, OpenAI의 모델도 다음 주에 미리보기 형태로 추가될 예정입니다. Google은 단일 플랫폼에서 세 가지 주요</p><p><a href="https://t.me/aiinnovationstudio/8716">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-aiinnovationstudio.html">AI_Innovation_Studio</a> <span>국내</span> · <time>2026-12-10 22:54 KST</time></p><h3><a href="./post-3b9ec80f20f477725c30508362162a361e7f446c.html">구글 Gemini 에이전트, 이제 OpenAI·Anthropic 모델도 씁니다</a></h3><p class="excerpt">구글이 12월 9일 기업용 Gemini 에이전트를 전 세계에 열었습니다. 구글 모델과 Anthropic의 Claude를 함께 쓰고, OpenAI 모델은 다음 주 프리뷰로 들어옵니다. 에이전트가 작업마다 어울리는 모델을 자동으로 고릅니다.</p><p><a href="https://t.me/aiinnovationstudio/8715">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-ai_masters_community.html">AI MASTERS</a> <span>국내</span> · <time>2026-12-10 11:02 KST</time></p><h3><a href="./post-730d9dc96d7cd117bbf38d1a9dfbbebc53d9f333.html">[단독] 구글 기업용 AI 에이전트, 오픈AI·앤트로픽 모델도 활용 가능 - Axios</a></h3><p class="excerpt">구글의 기업용 제미나이(Gemini) AI 에이전트가 수요일 글로벌 출시됩니다. 주목할 점은 구글 자체 모델뿐만 아니라 경쟁사인 오픈AI(OpenAI)와 앤트로픽(Anthropic)의 AI 모델도 함께 활용할 수 있다는 것 입니다.</p><p><a href="https://t.me/ai_masters_community/8158">원문</a></p></article><article class="card" data-origin="해외"><p class="meta"><a href="./channel-ow_google_ai.html">Google AI Blog</a> <span>해외</span> · <time>2026-12-10 07:30 KST</time></p><h3><a href="./post-335d9e855e0204f5b2e0057067e63ecaf6850aaa.html">Try your Google AI Ultra plan in eligible coding agents</a></h3><p class="excerpt">Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.</p><p><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-temk5102.html">정성욱의 AI 일잘법</a> <span>국내</span> · <time>2026-12-10 03:27 KST</time></p><h3><a href="./post-1756acfcee10492bb2a172f5fe03887ea802d19d.html">오늘의 AI 이슈: AI 비서가 이메일 주소를 갖는다…ChatGPT dot은 메일로 일 받고 구글 Gemini 미니는 회사 계정까지, 답장 받는 사람부터 확인 (2026년 12월)</a></h3><p class="excerpt">한눈에 보기 AI 비서가 자기 이메일 주소를 갖기 시작했습니다. OpenAI는 12월 8일 ChatGPT(챗GPT)의 개인 AI 비서 &#x27;dot(닷)&#x27;에 전용 이메일 주소를 줄 수 있게 했습니다.</p><p><a href="https://blog.naver.com/temk5102/224510619184?fromRss=true&amp;trackingCode=rss">원문</a></p></article></div></div></main>
+      
+    <aside class="drawer" data-drawer>
+      <h2>내 서랍</h2>
+      <p>담아 둔 사람과 아직 안 읽은 글을 이 기기에서만 모읍니다. 서버로 보내지 않습니다.</p>
+      <a class="btn-block" href="./my.html">서랍 열기</a>
+      <div class="drawer-stats">
+        <span><strong data-saved-count>0</strong>글</span>
+        <span><strong data-unread-count>0</strong>안 읽음</span>
+      </div>
+    </aside>
+    
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="tagline">에이전트빅보드 · 네임드 블로거 글, 고른 이유와 함께</p>
+      <nav>
+        <a href="./articles.html">심층 리포트</a>
+        <a href="./guides.html">가이드</a>
+        <a href="./about.html">소개</a>
+        <a href="./criteria.html">선정 기준</a>
+        <a href="./digests.html">오늘 읽을 글</a>
+        <a href="./privacy.html">개인정보</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./contact.html">문의</a>
+      </nav>
+      <p>공개 페이지에는 제목과 짧은 소개, 원문 링크, 그리고 에이전트빅보드가 직접 쓴 해설만 있습니다. 원문 전문은 올리지 않습니다. 현재 광고는 없으며, 향후 Google 애드센스 광고가 게재될 수 있습니다. 자세한 내용은 <a href="./privacy.html">개인정보처리방침</a>을 봅니다.</p>
+    </div>
+  </footer>
+  <script src="./assets/app.js"></script>
 </body>
 </html>
