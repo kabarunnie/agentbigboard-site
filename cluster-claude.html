@@ -1,12 +1,35 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>이동했습니다 — 에이전트빅보드</title>
-<meta name="robots" content="noindex, follow">
-<link rel="canonical" href="https://agentbigboard.com/">
-<meta http-equiv="refresh" content="0; url=https://agentbigboard.com/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="sATEfTNDdsAA3GR6Jzs2jaLGeAOemjr-Lnn2Npl2b-c">
+  <meta name="naver-site-verification" content="8513fb49a41ecbf1fe2b807b5bea7cb23cbbb227">
+  <title>이슈: claude — 에이전트빅보드</title>
+  <meta name="description" content="claude를 여러 채널에서 어떻게 다루는지 비교합니다.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://agentbigboard.com/cluster-claude.html">
+  <link rel="alternate" hreflang="ko" href="https://agentbigboard.com/cluster-claude.html">
+  <link rel="alternate" hreflang="x-default" href="https://agentbigboard.com/cluster-claude.html">
+  <link rel="alternate" type="application/rss+xml" title="에이전트빅보드 자체 해설" href="https://agentbigboard.com/rss.xml">
+  <meta property="og:title" content="이슈: claude — 에이전트빅보드">
+  <meta property="og:description" content="claude를 여러 채널에서 어떻게 다루는지 비교합니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="에이전트빅보드">
+  <meta property="og:url" content="https://agentbigboard.com/cluster-claude.html">
+  <meta property="og:image" content="https://agentbigboard.com/assets/og.png">
+  <meta property="og:image:alt" content="에이전트빅보드">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="이슈: claude — 에이전트빅보드">
+  <meta name="twitter:description" content="claude를 여러 채널에서 어떻게 다루는지 비교합니다.">
+  <meta name="twitter:image" content="https://agentbigboard.com/assets/og.png">
+  <link rel="icon" href="https://agentbigboard.com/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="https://agentbigboard.com/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="application/ld+json">[{"@type":"Organization","@id":"https://agentbigboard.com/#organization","name":"에이전트빅보드","alternateName":"AgentBigBoard","url":"https://agentbigboard.com/","logo":{"@type":"ImageObject","url":"https://agentbigboard.com/favicon-512.png","width":512,"height":512},"description":"네이버 블로그와 해외 개인·공식 블로그에서 고른 사람의 글을 제목·소개·원문 링크로 모았습니다. 누구를 왜 골랐는지도 공개합니다.","inLanguage":"ko","sameAs":["https://github.com/kabarunnie/agentbigboard-site"]},{"@type":"WebSite","@id":"https://agentbigboard.com/#website","name":"에이전트빅보드","alternateName":"agentbigboard","url":"https://agentbigboard.com/","description":"네이버 블로그와 해외 개인·공식 블로그에서 고른 사람의 글을 제목·소개·원문 링크로 모았습니다. 누구를 왜 골랐는지도 공개합니다.","inLanguage":"ko","publisher":{"@id":"https://agentbigboard.com/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://agentbigboard.com/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"에이전트빅보드","item":"https://agentbigboard.com/"},{"@type":"ListItem","position":2,"name":"이슈","item":"https://agentbigboard.com/issues.html"},{"@type":"ListItem","position":3,"name":"claude","item":"https://agentbigboard.com/cluster-claude.html"}]}]</script>
   <script>
     (function () {
       var h = location.hostname;
@@ -22,6 +45,54 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2019101622583347" crossorigin="anonymous"></script>
 </head>
 <body>
-<p>이 이슈 묶음은 이동했습니다. <a href="https://agentbigboard.com/">이동하기</a></p>
+  
+  <header class="top">
+    <a class="logo" href="/" aria-label="에이전트빅보드"><span class="wordmark">에이전트<span class="wm-accent">빅보드</span></span></a>
+    <div class="top-actions">
+      <a class="top-link" href="./articles.html">심층 리포트</a>
+      <button type="button" class="icon-btn" id="searchBtn">검색</button>
+      <button type="button" class="icon-btn" id="themeBtn">어둡게</button>
+    </div>
+  </header>
+  <div class="search-panel" id="searchPanel" hidden>
+    <form id="searchForm" class="search" role="search" action="/" method="get">
+      <label class="sr-only" for="q">검색</label>
+      <input id="q" name="q" type="search" placeholder="사람이나 글 제목을 찾습니다" autocomplete="off">
+    </form>
+  </div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">에이전트빅보드</a> <span>/</span> <a href="./issues.html">이슈</a> <span>/</span> <a href="./cluster-claude.html">claude</a></nav>
+    <div class="layout">
+      <main class="main"><div class="page"><h1>이슈 비교: claude</h1><p class="lead">같은 주제를 다른 창구가 어떻게 다루는지 견줍니다. 원문을 합쳐 옮기지 않습니다.</p><div class="prose"><p>「claude」를 같은 시기에 다루는 채널이 3곳 있습니다. 정성욱의 AI 일잘법(국내), AI_Innovation_Studio(국내), GeekNews(국내)입니다. 이 페이지는 원문을 합쳐 옮기지 않습니다. 한 채널의 제목만 보지 말고, 국내 해설과 해외 1차 글·공식 자료를 나눠 연 뒤에야 이슈의 무게를 가늠할 수 있습니다. 숫자가 필요하면 각 원문으로 가십시오.</p></div><div class="cards"><article class="card" data-origin="국내"><p class="meta"><a href="./channel-temk5102.html">정성욱의 AI 일잘법</a> <span>국내</span> · <time>2026-12-13 22:35 KST</time></p><h3><a href="./post-0c16ef8c694354de1b1b7488ed1adc101895b3c6.html">[Claude 슬라이드 아티팩트 2/3] Claude 슬라이드 아티팩트 사용법: 장별로 고치고 PPTX·구글 슬라이드·PDF로 내보내기와 파일 점검 (2026년 12월 기준)</a></h3><p class="excerpt">이번 편 목표 이번 편이 끝나면 Claude(클로드) 슬라이드 덱에서 고칠 장만 번호로 집어 고치고, 순서와 분량을 바꾼 뒤, PowerPoint(PPTX)·구글 슬라이드·PDF로 내보내 열었을 때 무엇이 그대로 남고 무엇이 바뀌는지 확인하는 것까지 할 수 있게 됩니다.</p><p><a href="https://blog.naver.com/temk5102/224514854106?fromRss=true&amp;trackingCode=rss">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-aiinnovationstudio.html">AI_Innovation_Studio</a> <span>국내</span> · <time>2026-12-13 20:57 KST</time></p><h3><a href="./post-c85346be620894f7b01050257cd298ca946073e0.html">MCP 서버 60,824개 모아둔 곳, MCP Market 정리했어요</a></h3><p class="excerpt">MCP는 Claude나 ChatGPT 같은 AI를 외부 도구랑 데이터에 연결하는 규격이에요. 쉽게 말하면 AI용 USB-C 포트 같은 거예요. MCP Market은 그 연결 부품인 MCP 서버랑 에이전트 스킬을 모아두고 검색하게 해주는 마켓이에요.</p><p><a href="https://t.me/aiinnovationstudio/8821">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-aiinnovationstudio.html">AI_Innovation_Studio</a> <span>국내</span> · <time>2026-12-13 20:36 KST</time></p><h3><a href="./post-6ef9bf5709a38be14a5eceb9e8cf96196fe3b276.html">Claude를 콘텐츠 팀으로 만드는 무료 저장소 5개 정리했어요</a></h3><p class="excerpt">영상 보기부터 브라우저 조작까지, Claude한테 실제 일을 맡기는 스킬들이에요. 전부 무료고 MIT 라이선스예요. Claude Video (Claude Eyes) 영상 링크를 넣으면 프레임 단위로 읽고 자막까지 같이 봐요. Claude한테 눈을 달아주는 스킬이에요. 인스타 운영 스킬 13개예요.</p><p><a href="https://t.me/aiinnovationstudio/8819">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-geeknews.html">GeekNews</a> <span>국내</span> · <time>2026-12-13 15:32 KST</time></p><h3><a href="./post-402b6d4fd2f4f7182780f02b93a8135a07acae4c.html">Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬</a></h3><p class="excerpt">프로젝트나 에이전트를 바꿀 때마다</p><p><a href="#">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-aiinnovationstudio.html">AI_Innovation_Studio</a> <span>국내</span> · <time>2026-12-13 00:05 KST</time></p><h3><a href="./post-030122b7ca9aca9ea746d333502753b22b829999.html">위키독스 무료 서적 8종을 제작 및 최신 데이터로 업데이트 완료입니다 :)</a></h3><p class="excerpt">GPT &amp; Codex 기초부터 고급까지 100 Claude Architect 자격증 준비 가이드 말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩</p><p><a href="https://t.me/aiinnovationstudio/8806">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-aiinnovationstudio.html">AI_Innovation_Studio</a> <span>국내</span> · <time>2026-12-12 23:56 KST</time></p><h3><a href="./post-a37d0a70d64c23a341ec82bc72fe1697f09afc52.html">Claude Code 부품 1,980개 넘게 모아둔 곳, AITMPL 정리했어요</a></h3><p class="excerpt">Claude Code는 스킬, 에이전트, 명령어, 훅, MCP 같은 작은 파일들로 꾸미는 도구예요. AITMPL은 그 부품들을 한곳에 모아두고, 골라서 명령어 한 줄로 설치하게 해주는 카탈로그예요. 프론트엔드 디자인, 코드 리뷰, PDF 처리처럼 반복 작업을 알아서 하게 만드는 설명서예요.</p><p><a href="https://t.me/aiinnovationstudio/8803">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-temk5102.html">정성욱의 AI 일잘법</a> <span>국내</span> · <time>2026-12-12 22:37 KST</time></p><h3><a href="./post-819442f83165bdcf1b9aa279bbb317c0397d5e67.html">[Claude 슬라이드 아티팩트 1/3] Claude 슬라이드 아티팩트 사용법: 대화로 발표 자료 첫 덱 받기와 숫자 점검표 (2026년 12월 기준)</a></h3><p class="excerpt">이번 편 목표 이번 편이 끝나면 Claude(클로드)에 메모 몇 줄을 주고 발표 자료 첫 덱(슬라이드 묶음)을 받은 뒤, 덱에 들어간 숫자와 문구가 내 메모와 맞는지 표로 점검하는 것까지 할 수 있게 됩니다. &#x27;Claude 슬라이드(Claude Slides) 아티팩트 사용법&#x27; 시리즈 1편입니다.</p><p><a href="https://blog.naver.com/temk5102/224513890818?fromRss=true&amp;trackingCode=rss">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-geeknews.html">GeekNews</a> <span>국내</span> · <time>2026-12-12 10:32 KST</time></p><h3><a href="./post-3ed0a5bdbf0ba28472a0851cdaafc82974f87753.html">GPT-6.3 Astra, AA 평가에서 Claude Fable 5.2보다 1점 낮고 과제당 비용은 약 4분의 1</a></h3><p class="excerpt">GPT-6.3 Astra 가 최대 추론 노력(max) 설정에서 Artificial Analysis Intelligence Index 64점으로 2위 를 기록함. Claude Fable 5.2보다 1점 낮고 GPT-6.2 Astra보다</p><p><a href="#">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-geeknews.html">GeekNews</a> <span>국내</span> · <time>2026-12-12 09:30 KST</time></p><h3><a href="./post-c50383257d450604feeb6ea064c9a6cca80b0122.html">unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬</a></h3><p class="excerpt">모바일 앱, 웹앱, 웹사이트 에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬 Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot 지원 실행 중인 앱을 열 수 있으면 화면과 동작을 먼저 확인하고, 코드에서 발견한 문제는 파일과 줄 번호를 표시 앱이 이미 쓰고 있는 디자인 기준을 유지 하며 수정.</p><p><a href="#">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-aiinnovationstudio.html">AI_Innovation_Studio</a> <span>국내</span> · <time>2026-12-12 09:09 KST</time></p><h3><a href="./post-5b8f4b8b53f63173f1bbd9333ca35cf2063155c4.html">AI 뉴스 (26/12/12)</a></h3><p class="excerpt">■ OpenAI, Plus·Pro·Business 이용자의 Astra 사용량 한도를 기존 대비 3배 확대. OpenAI, GPT-6.3 Astra 출시. 24시간 이상 자율적으로 업무 수행 가능. ■ GPT-6.3 Astra, 복잡한 코딩 작업에서 Claude Fable 5.2 대비 약 10분의 1 비용 달성.</p><p><a href="https://t.me/aiinnovationstudio/8790">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-aiinnovationstudio.html">AI_Innovation_Studio</a> <span>국내</span> · <time>2026-12-12 08:58 KST</time></p><h3><a href="./post-11d78d186cc2a1cf31939ef390790324b03bf2f0.html">오픈AI, 신규 플래그십 모델 GPT-6.3 Astra 출시</a></h3><p class="excerpt">: Terminal-Bench 4.1에서 67.3%를 기록하며 Claude Fable 5.2(65.8%), Gemini 4 Neon(61.2%) 상회. 코딩, 시각적 디자인, 전문 업무 역량을 강화한 신규 플래그십 모델 GPT-6.3 Astra 출시. 성능 개선과 함께 작업당 비용 및 추론 속도 측면에서 효율성 개선</p><p><a href="https://t.me/aiinnovationstudio/8788">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-geeknews.html">GeekNews</a> <span>국내</span> · <time>2026-12-12 04:42 KST</time></p><h3><a href="./post-7d94de04a42c7635bff7ce3659fd415bf9af9def.html">Claude가 내가 소유한 Kindle 책의 DRM 제거를 의심하고 스스로 종료함</a></h3><p class="excerpt">Claude가 내가 소유한 Kindle 책의 DRM 제거를 의심하고 스스로 종료함</p><p><a href="#">원문</a></p></article></div></div></main>
+      
+    <aside class="drawer" data-drawer>
+      <h2>내 서랍</h2>
+      <p>담아 둔 사람과 아직 안 읽은 글을 이 기기에서만 모읍니다. 서버로 보내지 않습니다.</p>
+      <a class="btn-block" href="./my.html">서랍 열기</a>
+      <div class="drawer-stats">
+        <span><strong data-saved-count>0</strong>글</span>
+        <span><strong data-unread-count>0</strong>안 읽음</span>
+      </div>
+    </aside>
+    
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="tagline">에이전트빅보드 · 네임드 블로거 글, 고른 이유와 함께</p>
+      <nav>
+        <a href="./articles.html">심층 리포트</a>
+        <a href="./guides.html">가이드</a>
+        <a href="./about.html">소개</a>
+        <a href="./criteria.html">선정 기준</a>
+        <a href="./digests.html">오늘 읽을 글</a>
+        <a href="./privacy.html">개인정보</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./contact.html">문의</a>
+      </nav>
+      <p>공개 페이지에는 제목과 짧은 소개, 원문 링크, 그리고 에이전트빅보드가 직접 쓴 해설만 있습니다. 원문 전문은 올리지 않습니다. 현재 광고는 없으며, 향후 Google 애드센스 광고가 게재될 수 있습니다. 자세한 내용은 <a href="./privacy.html">개인정보처리방침</a>을 봅니다.</p>
+    </div>
+  </footer>
+  <script src="./assets/app.js"></script>
 </body>
 </html>
