@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="sATEfTNDdsAA3GR6Jzs2jaLGeAOemjr-Lnn2Npl2b-c">
+  <meta name="naver-site-verification" content="8513fb49a41ecbf1fe2b807b5bea7cb23cbbb227">
+  <title>이슈: HBM — 에이전트빅보드</title>
+  <meta name="description" content="HBM을 여러 채널에서 어떻게 다루는지 비교합니다.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://agentbigboard.com/cluster-hbm.html">
+  <link rel="alternate" hreflang="ko" href="https://agentbigboard.com/cluster-hbm.html">
+  <link rel="alternate" hreflang="x-default" href="https://agentbigboard.com/cluster-hbm.html">
+  <link rel="alternate" type="application/rss+xml" title="에이전트빅보드 자체 해설" href="https://agentbigboard.com/rss.xml">
+  <meta property="og:title" content="이슈: HBM — 에이전트빅보드">
+  <meta property="og:description" content="HBM을 여러 채널에서 어떻게 다루는지 비교합니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="에이전트빅보드">
+  <meta property="og:url" content="https://agentbigboard.com/cluster-hbm.html">
+  <meta property="og:image" content="https://agentbigboard.com/assets/og.png">
+  <meta property="og:image:alt" content="에이전트빅보드">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="이슈: HBM — 에이전트빅보드">
+  <meta name="twitter:description" content="HBM을 여러 채널에서 어떻게 다루는지 비교합니다.">
+  <meta name="twitter:image" content="https://agentbigboard.com/assets/og.png">
+  <link rel="icon" href="https://agentbigboard.com/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="https://agentbigboard.com/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="application/ld+json">[{"@type":"Organization","@id":"https://agentbigboard.com/#organization","name":"에이전트빅보드","alternateName":"AgentBigBoard","url":"https://agentbigboard.com/","logo":{"@type":"ImageObject","url":"https://agentbigboard.com/favicon-512.png","width":512,"height":512},"description":"네이버 블로그와 해외 개인·공식 블로그에서 고른 사람의 글을 제목·소개·원문 링크로 모았습니다. 누구를 왜 골랐는지도 공개합니다.","inLanguage":"ko","sameAs":["https://github.com/kabarunnie/agentbigboard-site"]},{"@type":"WebSite","@id":"https://agentbigboard.com/#website","name":"에이전트빅보드","alternateName":"agentbigboard","url":"https://agentbigboard.com/","description":"네이버 블로그와 해외 개인·공식 블로그에서 고른 사람의 글을 제목·소개·원문 링크로 모았습니다. 누구를 왜 골랐는지도 공개합니다.","inLanguage":"ko","publisher":{"@id":"https://agentbigboard.com/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://agentbigboard.com/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"에이전트빅보드","item":"https://agentbigboard.com/"},{"@type":"ListItem","position":2,"name":"이슈","item":"https://agentbigboard.com/issues.html"},{"@type":"ListItem","position":3,"name":"HBM","item":"https://agentbigboard.com/cluster-hbm.html"}]}]</script>
+  <script>
+    (function () {
+      var h = location.hostname;
+      if (h !== 'agentbigboard.com' && h !== 'www.agentbigboard.com') return;  // 로컬·미리보기·터널 방문은 GA에 보내지 않음
+      var s = document.createElement("script"); s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=G-GFBK8J322P"; document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-GFBK8J322P');
+    })();
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2019101622583347" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-2019101622583347">
+</head>
+<body>
+  
+  <header class="top">
+    <a class="logo" href="/" aria-label="에이전트빅보드"><span class="wordmark">에이전트<span class="wm-accent">빅보드</span></span></a>
+    <div class="top-actions">
+      <a class="top-link" href="./articles.html">심층 리포트</a>
+      <button type="button" class="icon-btn" id="searchBtn">검색</button>
+      <button type="button" class="icon-btn" id="themeBtn">어둡게</button>
+    </div>
+  </header>
+  <div class="search-panel" id="searchPanel" hidden>
+    <form id="searchForm" class="search" role="search" action="/" method="get">
+      <label class="sr-only" for="q">검색</label>
+      <input id="q" name="q" type="search" placeholder="사람이나 글 제목을 찾습니다" autocomplete="off">
+    </form>
+  </div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">에이전트빅보드</a> <span>/</span> <a href="./issues.html">이슈</a> <span>/</span> <a href="./cluster-hbm.html">HBM</a></nav>
+    <div class="layout">
+      <main class="main"><div class="page"><h1>이슈 비교: HBM</h1><p class="lead">같은 주제를 다른 창구가 어떻게 다루는지 견줍니다. 원문을 합쳐 옮기지 않습니다.</p><div class="prose"><p>「HBM」을 같은 시기에 다루는 채널이 6곳 있습니다. 딜사이트 블로그(국내), 한국경제(국내), 벤처스퀘어(국내), fuzewire (1인기업·스타트업 툴)(국내), 토큰포스트 공식 채널(국내), TNBfolio(국내)입니다. 이 페이지는 원문을 합쳐 옮기지 않습니다. 한 채널의 제목만 보지 말고, 국내 해설과 해외 1차 글·공식 자료를 나눠 연 뒤에야 이슈의 무게를 가늠할 수 있습니다. 숫자가 필요하면 각 원문으로 가십시오.</p></div><div class="cards"><article class="card" data-origin="국내"><p class="meta"><a href="./channel-dealsite.html">딜사이트 블로그</a> <span>국내</span> · <time>2026-12-14 23:00 KST</time></p><h3><a href="./post-a444c1bc1dbbdae146ae0152ff19b0ef64f39d3d.html">다원넥스뷰, 117억 수주 &#x27;올해 최대&#x27;…AI·HBM 타고 실적 퀀텀점프</a></h3><p class="excerpt">올해 수주 규모 326억원…sLSMB·dLSMB 신성장 동력 강화 다원넥스뷰가 117억원 규모의 반도체 테스트용 본딩 장비 공급계약을 따내며 올해 공시 기준 누적 수주액을 326억원대로 늘렸습니다. 지난해 연간 매출의 1.2배에 달하는 규모입니다.</p><p><a href="https://blog.naver.com/dealsite/224516280889?fromRss=true&amp;trackingCode=rss">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-hankyung_fin.html">한국경제</a> <span>국내</span> · <time>2026-12-14 15:59 KST</time></p><h3><a href="./post-7f8bdf309e28c191f06441d6c3db4c3c7234d310.html">HBM·AI 반도체 호황에 웃는 뷰웍스…산업용 카메라 매출 90% 급증</a></h3><p class="excerpt">HBM·AI 반도체 호황에 웃는 뷰웍스…산업용 카메라 매출 90% 급증</p><p><a href="https://t.me/hankyung_fin/364045">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-venturesquare_rss.html">벤처스퀘어</a> <span>국내</span> · <time>2026-12-14 13:59 KST</time></p><h3><a href="./post-d9d0c67fb8d97afbc22438c217fbc82ec0566683.html">하이퍼엑셀, HBM 없이 구현하는 고효율 AI 추론…‘대한민국 기술대상’ 산업통상부 장관상 수상</a></h3><p class="excerpt">AI 반도체 스타트업 하이퍼엑셀이 LLM 추론 특화 고효율·저전력 LPU 기반 반도체 아키텍처로 ‘2026 대한민국 기술대상’ 산업통상부 장관상을 수상했다.</p><p><a href="https://www.venturesquare.net/1136997/">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-dealsite.html">딜사이트 블로그</a> <span>국내</span> · <time>2026-12-14 13:40 KST</time></p><h3><a href="./post-a89d793c260c9c1e8177f9c4bc08fdeab6165f0f.html">삼성전자, 리벨리온에 2억달러 베팅…AI 반도체 시너지</a></h3><p class="excerpt">유상증자 방식 거론…파운드리·HBM 협력 강화 삼성전자가 국내 인공지능(AI) 반도체 팹리스 리벨리온에 2억달러 규모의 지분 투자를 추진합니다. 파운드리(반도체 위탁생산)와 메모리, 첨단 패키징 분야에서 기술 협력을 이어온 리벨리온과 자본 관계까지 맺어 AI 반도체 사업의 시너지를 높이려는 행보로 풀이됩니다.</p><p><a href="https://blog.naver.com/dealsite/224515515716?fromRss=true&amp;trackingCode=rss">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-fuzewire.html">fuzewire (1인기업·스타트업 툴)</a> <span>국내</span> · <time>2026-12-14 12:21 KST</time></p><h3><a href="./post-8ccbb6a753eaf6f42e064fde6033ba23cecfbce1.html">HBM 점유율 격차 9%p로…삼성전자 HBM4 추격과 메모리 선급금 경쟁</a></h3><p class="excerpt">시장조사업체 카운터포인트리서치 집계로 올해 3분기 매출 기준 점유율은 SK하이닉스 44%, 삼성전자 35%로 격차가 9%포인트까지 좁혀졌습니다. 고대역폭 메모리(HBM) 시장에서 삼성전자가 SK하이닉스를 한 자릿수 격차까지 따라붙었습니다. 1년 전 33%포인트 벌어졌던 차이가 두 분기 만에 28%포인트 줄어든 것입니다.</p><p><a href="https://blog.naver.com/fuzewire/224515435508?fromRss=true&amp;trackingCode=rss">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-tokenpost_kr.html">토큰포스트 공식 채널</a> <span>국내</span> · <time>2026-12-14 10:01 KST</time></p><h3><a href="./post-a7a5499545c80cf0d89ec140a9aec14950a6136e.html">JP모건, 2027년 범용 D램 38% 상승 전망</a></h3><p class="excerpt">JP모건은 HBM과 낸드플래시 평균판매가격도 2027년 각각 96%, 24% 오를 것으로 예상했다. JP모건, 2027년 범용 D램 38% 상승 전망 HBM 공급 부족은 2028년까지 이어지고 삼성전자와 SK하이닉스의 HBM 사업 평균 영업이익률은 70%를 웃돌 것으로 추정했다.</p><p><a href="https://t.me/tokenpost_kr/154857">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-TNBfolio.html">TNBfolio</a> <span>국내</span> · <time>2026-12-13 22:41 KST</time></p><h3><a href="./post-8948d3ea79fa0cc6aa086dcc5188042d368954eb.html">속보: 화웨이가 4,096비트 인터페이스를 갖춘 64채널 맞춤형 HBM(고대역폭메모리)을 개발해 내년 2월 ISSCC 2027에서 세부 내용을 공개한다.</a></h3><p class="excerpt">이 인터페이스 폭은 업계 표준 HBM4의 2배, 마벨의 맞춤형 HBM의 4배에 달한다. 채널 수와 I/O 핀 수도 HBM4 대비 각각 2배로 늘었다. 메모리 컨트롤러를 내장했고, 웨이퍼 5장을 직접 붙이는 웨이퍼 온 웨이퍼(wafer-on-wafer) 하이브리드 본딩으로 5층 구조를 만들었다.</p><p><a href="https://t.me/TNBfolio/72355">원문</a></p></article><article class="card" data-origin="국내"><p class="meta"><a href="./channel-hankyung_fin.html">한국경제</a> <span>국내</span> · <time>2026-12-13 19:54 KST</time></p><h3><a href="./post-7a84769b94b7aaecba99b965f02fd4fbb4eeb9a4.html">&quot;HBM=SK하이닉스였는데&quot;…삼성전자, 점유율 턱밑 추격</a></h3><p class="excerpt">&quot;HBM=SK하이닉스였는데&quot;…삼성전자, 점유율 턱밑 추격</p><p><a href="https://t.me/hankyung_fin/363960">원문</a></p></article></div></div></main>
+      
+    <aside class="drawer" data-drawer>
+      <h2>내 서랍</h2>
+      <p>담아 둔 사람과 아직 안 읽은 글을 이 기기에서만 모읍니다. 서버로 보내지 않습니다.</p>
+      <a class="btn-block" href="./my.html">서랍 열기</a>
+      <div class="drawer-stats">
+        <span><strong data-saved-count>0</strong>글</span>
+        <span><strong data-unread-count>0</strong>안 읽음</span>
+      </div>
+    </aside>
+    
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="tagline">에이전트빅보드 · 네임드 블로거 글, 고른 이유와 함께</p>
+      <nav>
+        <a href="./articles.html">심층 리포트</a>
+        <a href="./guides.html">가이드</a>
+        <a href="./about.html">소개</a>
+        <a href="./criteria.html">선정 기준</a>
+        <a href="./digests.html">오늘 읽을 글</a>
+        <a href="./privacy.html">개인정보</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./contact.html">문의</a>
+      </nav>
+      <p>공개 페이지에는 제목과 짧은 소개, 원문 링크, 그리고 에이전트빅보드가 직접 쓴 해설만 있습니다. 원문 전문은 올리지 않습니다. 현재 광고는 없으며, 향후 Google 애드센스 광고가 게재될 수 있습니다. 자세한 내용은 <a href="./privacy.html">개인정보처리방침</a>을 봅니다.</p>
+    </div>
+  </footer>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
