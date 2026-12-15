@@ -7,7 +7,11 @@
 자체 글은 공식 자료 링크를 함께 적고, 확인하지 못한 내용은 「미확인」으로 표시합니다. 투자 자문이 아닙니다.
 공식 주소: https://agentbigboard.com/  언어: 한국어(ko)  짧은 안내: https://agentbigboard.com/llms.txt
 
-## 자체 글 (16편, 최신순)
+## 자체 글 (18편, 최신순)
+
+### [MCP 도입 가이드: 구조와 보안 체크리스트, 대표 서버](https://agentbigboard.com/article-mcp-guide-security-2026-12.html)
+- 2026-12-14 · AI·테크
+- 요약: MCP(Model Context Protocol)의 호스트·클라이언트·서버 구조, 전송 방식과 인증 규칙, 공식 보안 문서가 짚는 공격 유형을 도입 전 체크리스트로 정리했습니다. 공식 저장소의 참조 서버 7개도 함께 적었습니다.
 
 ### [AI 코딩 에이전트 요금 비교: 클로드 코드·코덱스·코파일럿 한도](https://agentbigboard.com/article-ai-coding-agent-pricing-2026-12.html)
 - 2026-12-07 · AI·테크
@@ -16,6 +20,10 @@
 ### [챗GPT Pro·클로드 Max·제미나이 울트라 손익분기 비교](https://agentbigboard.com/article-ai-premium-plans-breakeven-2026-12.html)
 - 2026-12-07 · AI·테크
 - 요약: 월 100~500달러 AI 상위 요금제를 기본 요금제 대비 사용량 배수로 나눠 손익분기를 계산했습니다. 클로드 Max·Ultra와 제미나이 울트라는 배수를 공개하고, 챗GPT Pro는 배수를 공개하지 않습니다.
+
+### [AI API 종량제 vs 월 정액제: 월 토큰 사용량별 비용 계산](https://agentbigboard.com/article-api-vs-subscription-cost-2026-12.html)
+- 2026-12-07 · AI·테크
+- 요약: OpenAI·앤트로픽·구글의 API 공식 토큰 단가로 월 100만~5,000만 토큰 비용을 계산하고, 월 20·100·200달러 정액제와 같은 돈이면 몇 토큰인지 맞춰 봤습니다. 단가는 2026년 12월 14일 확인입니다.
 
 ### [AI 보안 위협과 미국 보안주: 양자내성 암호와 실적](https://agentbigboard.com/article-ai-security-stocks-2026-12.html)
 - 2026-12-07 · 주식

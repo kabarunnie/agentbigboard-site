@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="sATEfTNDdsAA3GR6Jzs2jaLGeAOemjr-Lnn2Npl2b-c">
+  <meta name="naver-site-verification" content="8513fb49a41ecbf1fe2b807b5bea7cb23cbbb227">
+  <title>MCP 도입 가이드: 구조와 보안 체크리스트, 대표 서버 — 에이전트빅보드</title>
+  <meta name="description" content="MCP(Model Context Protocol)의 호스트·클라이언트·서버 구조, 전송 방식과 인증 규칙, 공식 보안 문서가 짚는 공격 유형을 도입 전 체크리스트로 정리했습니다. 공식 저장소의 참조 서버 7개도 함께 적었습니다.">
+  <meta name="robots" content="index, follow, max-snippet:-1">
+  <link rel="canonical" href="https://agentbigboard.com/article-mcp-guide-security-2026-12.html">
+  <link rel="alternate" hreflang="ko" href="https://agentbigboard.com/article-mcp-guide-security-2026-12.html">
+  <link rel="alternate" hreflang="x-default" href="https://agentbigboard.com/article-mcp-guide-security-2026-12.html">
+  <link rel="alternate" type="application/rss+xml" title="에이전트빅보드 자체 해설" href="https://agentbigboard.com/rss.xml">
+  <meta property="og:title" content="MCP 도입 가이드: 구조와 보안 체크리스트, 대표 서버 — 에이전트빅보드">
+  <meta property="og:description" content="MCP(Model Context Protocol)의 호스트·클라이언트·서버 구조, 전송 방식과 인증 규칙, 공식 보안 문서가 짚는 공격 유형을 도입 전 체크리스트로 정리했습니다. 공식 저장소의 참조 서버 7개도 함께 적었습니다.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="에이전트빅보드">
+  <meta property="og:url" content="https://agentbigboard.com/article-mcp-guide-security-2026-12.html">
+  <meta property="og:image" content="https://agentbigboard.com/assets/og.png">
+  <meta property="og:image:alt" content="에이전트빅보드">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MCP 도입 가이드: 구조와 보안 체크리스트, 대표 서버 — 에이전트빅보드">
+  <meta name="twitter:description" content="MCP(Model Context Protocol)의 호스트·클라이언트·서버 구조, 전송 방식과 인증 규칙, 공식 보안 문서가 짚는 공격 유형을 도입 전 체크리스트로 정리했습니다. 공식 저장소의 참조 서버 7개도 함께 적었습니다.">
+  <meta name="twitter:image" content="https://agentbigboard.com/assets/og.png">
+  <link rel="icon" href="https://agentbigboard.com/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="https://agentbigboard.com/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="application/ld+json">[{"@type":"Organization","@id":"https://agentbigboard.com/#organization","name":"에이전트빅보드","alternateName":"AgentBigBoard","url":"https://agentbigboard.com/","logo":{"@type":"ImageObject","url":"https://agentbigboard.com/favicon-512.png","width":512,"height":512},"description":"네이버 블로그와 해외 개인·공식 블로그에서 고른 사람의 글을 제목·소개·원문 링크로 모았습니다. 누구를 왜 골랐는지도 공개합니다.","inLanguage":"ko","sameAs":["https://github.com/kabarunnie/agentbigboard-site"]},{"@type":"WebSite","@id":"https://agentbigboard.com/#website","name":"에이전트빅보드","alternateName":"agentbigboard","url":"https://agentbigboard.com/","description":"네이버 블로그와 해외 개인·공식 블로그에서 고른 사람의 글을 제목·소개·원문 링크로 모았습니다. 누구를 왜 골랐는지도 공개합니다.","inLanguage":"ko","publisher":{"@id":"https://agentbigboard.com/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://agentbigboard.com/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"에이전트빅보드","item":"https://agentbigboard.com/"},{"@type":"ListItem","position":2,"name":"자체 해설","item":"https://agentbigboard.com/articles.html"},{"@type":"ListItem","position":3,"name":"MCP 도입 가이드: 구조와 보안 체크리스트, 대표 서버","item":"https://agentbigboard.com/article-mcp-guide-security-2026-12.html"}]},{"@type":"Article","headline":"MCP 도입 가이드: 구조와 보안 체크리스트, 대표 서버","description":"MCP(Model Context Protocol)의 호스트·클라이언트·서버 구조, 전송 방식과 인증 규칙, 공식 보안 문서가 짚는 공격 유형을 도입 전 체크리스트로 정리했습니다. 공식 저장소의 참조 서버 7개도 함께 적었습니다.","url":"https://agentbigboard.com/article-mcp-guide-security-2026-12.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://agentbigboard.com/article-mcp-guide-security-2026-12.html"},"inLanguage":"ko","isAccessibleForFree":true,"author":{"@type":"Organization","name":"에이전트빅보드 편집부","url":"https://agentbigboard.com/about.html"},"publisher":{"@type":"Organization","@id":"https://agentbigboard.com/#organization","name":"에이전트빅보드","url":"https://agentbigboard.com/","logo":{"@type":"ImageObject","url":"https://agentbigboard.com/favicon-512.png","width":512,"height":512}},"image":"https://agentbigboard.com/assets/og.png","datePublished":"2026-12-14T16:51:00+09:00","dateModified":"2026-12-14T16:51:00+09:00"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"MCP 서버는 무료로 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"공식 저장소의 참조 서버는 공개돼 있고 npx·uvx로 실행합니다. 다만 연결하는 AI 앱의 요금제와 외부 서비스의 API 비용은 따로 들 수 있어, 각 서비스 요금을 확인해야 합니다."}},{"@type":"Question","name":"MCP를 쓰면 AI가 내 컴퓨터 파일을 마음대로 고칠 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"서버에 준 권한만큼 가능합니다. Filesystem 서버는 접근 제어를 설정할 수 있다고 저장소가 적고, 도구 명세는 사람이 도구 호출을 거부할 수 있어야 한다고 권합니다."}},{"@type":"Question","name":"원격 MCP 서버는 로그인이 꼭 필요한가요?","acceptedAnswer":{"@type":"Answer","text":"명세는 인증을 선택 사항으로 두지만, HTTP 기반 전송에서는 OAuth 기반 인증 명세를 따르도록 권합니다. 개인 데이터가 오가는 서버라면 인증 여부를 먼저 확인해야 합니다."}},{"@type":"Question","name":"MCP와 일반 API 연동은 무엇이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"MCP는 AI 앱과 외부 시스템을 잇는 공통 규격이라, 한 번 만든 서버를 여러 AI 앱에서 쓸 수 있다고 공식 소개가 설명합니다. API는 서비스마다 연동 방식이 다릅니다."}}]}]</script>
+  <script>
+    (function () {
+      var h = location.hostname;
+      if (h !== 'agentbigboard.com' && h !== 'www.agentbigboard.com') return;  // 로컬·미리보기·터널 방문은 GA에 보내지 않음
+      var s = document.createElement("script"); s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=G-GFBK8J322P"; document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-GFBK8J322P');
+    })();
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2019101622583347" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-2019101622583347">
+</head>
+<body>
+  
+  <header class="top">
+    <a class="logo" href="/" aria-label="에이전트빅보드"><span class="wordmark">에이전트<span class="wm-accent">빅보드</span></span></a>
+    <div class="top-actions">
+      <a class="top-link" href="./articles.html">심층 리포트</a>
+      <button type="button" class="icon-btn" id="searchBtn">검색</button>
+      <button type="button" class="icon-btn" id="themeBtn">어둡게</button>
+    </div>
+  </header>
+  <div class="search-panel" id="searchPanel" hidden>
+    <form id="searchForm" class="search" role="search" action="/" method="get">
+      <label class="sr-only" for="q">검색</label>
+      <input id="q" name="q" type="search" placeholder="사람이나 글 제목을 찾습니다" autocomplete="off">
+    </form>
+  </div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">에이전트빅보드</a> <span>/</span> <a href="./articles.html">자체 해설</a> <span>/</span> <a href="./article-mcp-guide-security-2026-12.html">MCP 도입 가이드: 구조와 보안 체크리스트, 대표 서버</a></nav>
+    <div class="layout">
+      <main class="main"><article class="article page"><p class="meta"><span>에이전트빅보드 편집부</span> · <time datetime="2026-12-14T16:51:00+09:00">2026-12-14 16:51 KST</time> · AI·테크</p><h1>MCP 도입 가이드: 구조와 보안 체크리스트, 대표 서버</h1>
+    <div class="prose lead-block answer-lead"><p><strong>MCP 도입은 서버를 늘리기 전에 권한과 출처를 점검하는 일부터 시작해야 합니다.</strong> MCP(Model Context Protocol) 도입 가이드로, 공식 문서의 구조 설명과 보안 권고, 공식 저장소의 참조 서버 목록을 2026년 12월 14일에 열어 정리했습니다.</p>
+<p>공식 문서의 최신 명세 버전은 2026-07-28입니다.</p>
+<p>특정 제품의 성능 비교는 하지 않습니다.</p></div>
+    
+    <section class="key-box" aria-labelledby="key-box-title"><h2 id="key-box-title">세 줄로 읽기</h2><ol class="takeaways" aria-label="세 줄"><li><span class="n">1</span><span>MCP는 호스트 하나가 서버마다 클라이언트 하나씩을 두는 구조이고, 2026-07-28 명세부터 요청마다 버전과 기능을 싣는 상태 없는 프로토콜입니다.</span></li><li><span class="n">2</span><span>보안 문제의 핵심은 서버가 받은 토큰을 검증 없이 넘기는 것, 넓은 권한, 출처를 모르는 로컬 서버이며 공식 문서가 각각의 대응을 적습니다.</span></li><li><span class="n">3</span><span>도입은 읽기 전용 서버 하나로 시작해 도구 실행마다 사람 확인을 켜고, 권한은 필요한 범위만 주는 순서가 안전합니다.</span></li></ol></section>
+    <nav class="toc" aria-label="목차"><p class="toc-label">이 글의 차례</p><ol><li><a href="#30초-결론-MCP를-도입할-때-무엇부터-봐야-하나">30초 결론: MCP를 도입할 때 무엇부터 봐야 하나?</a></li><li><a href="#MCP-구조는-어떻게-되어-있나">MCP 구조는 어떻게 되어 있나?</a></li><li><a href="#전송-방식과-인증은-무엇이-다른가">전송 방식과 인증은 무엇이 다른가?</a></li><li><a href="#MCP-보안-체크리스트는-무엇을-확인하나">MCP 보안 체크리스트는 무엇을 확인하나?</a></li><li><a href="#대표-MCP-서버에는-무엇이-있나">대표 MCP 서버에는 무엇이 있나?</a></li><li><a href="#도입-예시를-체크리스트로-점검하면">도입 예시를 체크리스트로 점검하면?</a></li><li><a href="#상황별로-어떤-MCP-구성이-맞나">상황별로 어떤 MCP 구성이 맞나?</a></li><li><a href="#실무에서는-어떤-순서로-도입하나">실무에서는 어떤 순서로 도입하나?</a></li><li><a href="#현재까지-확인된-내용">현재까지 확인된 내용</a></li><li><a href="#아직-확인하지-못한-것">아직 확인하지 못한 것</a></li><li><a href="#참고-자료-1차-출처와-확인일">참고 자료: 1차 출처와 확인일</a></li><li><a href="#누가-안내하나">누가 안내하나?</a></li><li><a href="#자주-묻는-질문">자주 묻는 질문</a></li><li><a href="#관련-글">관련 글</a></li></ol></nav>
+    <div class="prose article-body">
+      
+      <h2 id="30초-결론-MCP를-도입할-때-무엇부터-봐야-하나">30초 결론: MCP를 도입할 때 무엇부터 봐야 하나?</h2>
+<p>MCP는 AI 앱을 파일·데이터베이스·도구 같은 외부 시스템에 잇는 공개 표준이고, 도입 판단은 &#x27;어떤 서버를, 어떤 권한으로 붙이나&#x27;에서 갈립니다.</p>
+<p>공식 소개 문서는 MCP를 AI 앱의 USB-C 포트에 빗대며, 클로드(Claude)·챗GPT(ChatGPT)·비주얼 스튜디오 코드(Visual Studio Code)·커서(Cursor) 등이 지원한다고 적습니다(<a href="https://modelcontextprotocol.io/docs/getting-started/intro" rel="noopener">MCP 소개</a>, 2026-12-14). <u>서버마다 줄 권한과 실행 기록을 먼저 정해 두면, 나중에 연결 범위를 넓힐 때 무엇을 열었는지 되짚기 쉽습니다.</u></p>
+<h2 id="MCP-구조는-어떻게-되어-있나">MCP 구조는 어떻게 되어 있나?</h2>
+<p>MCP는 호스트(host), 클라이언트(client), 서버(server) 세 층으로 나뉩니다.</p>
+<p>공식 구조 문서는 호스트 하나가 여러 클라이언트를 만들고, 클라이언트 하나가 서버 하나와 1:1로 통신한다고 설명합니다(<a href="https://modelcontextprotocol.io/specification/latest/architecture" rel="noopener">MCP 구조</a>, 2026-12-14).</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>구성</th><th>하는 일</th><th>보안상 의미</th></tr></thead><tbody><tr><td>호스트</td><td>클라이언트 생성·관리, 연결 권한과 보안 정책·동의 집행, 사용자 인증 결정</td><td>여러 서버 사이의 경계를 지키는 곳</td></tr><tr><td>클라이언트</td><td>서버 하나와 통신, 요청마다 프로토콜 버전과 기능 첨부</td><td>서버끼리 직접 보지 못하게 분리</td></tr><tr><td>서버</td><td>리소스·도구·프롬프트를 제공, 로컬 프로세스 또는 원격 서비스</td><td>필요한 맥락만 받고 대화 전체는 못 봄</td></tr></tbody></table></div>
+<p>같은 문서는 MCP가 상태 없는(stateless) 프로토콜이라 모든 요청이 자기 버전과 기능을 스스로 싣는다고 적습니다. 서버는 대화 기록 전체나 다른 서버를 볼 수 없어야 하며, 서버 사이 상호작용은 호스트가 통제한다고도 적습니다. 메시지는 JSON-RPC 형식입니다.</p>
+<h2 id="전송-방식과-인증은-무엇이-다른가">전송 방식과 인증은 무엇이 다른가?</h2>
+<p>전송 방식은 로컬용 stdio와 원격용 Streamable HTTP 두 가지이고, 인증 규칙은 원격 쪽에 맞춰져 있습니다.</p>
+<p>인증 명세는 인증이 MCP 구현에서 선택 사항이라고 밝히면서, HTTP 기반 전송은 이 명세를 따르도록 권하고 stdio 전송은 따르지 말고 환경에서 자격 증명을 가져오도록 권합니다(<a href="https://modelcontextprotocol.io/specification/latest/basic/authorization" rel="noopener">MCP 인증</a>, 2026-12-14).</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>항목</th><th>stdio(로컬)</th><th>Streamable HTTP(원격)</th></tr></thead><tbody><tr><td>서버 위치</td><td>사용자 컴퓨터에서 프로세스로 실행</td><td>인터넷 너머 서비스</td></tr><tr><td>인증</td><td>환경에서 자격 증명 사용 권고</td><td>OAuth 기반 명세 준수 권고</td></tr><tr><td>주요 위험</td><td>악성 서버 실행, 로컬에 남은 서버</td><td>토큰 검증 누락, 넓은 권한</td></tr></tbody></table></div>
+<p>인증을 지원할 때 인증 서버는 OAuth 2.1을 구현해야 하고, MCP 서버는 OAuth 2.0 보호 리소스 메타데이터(RFC9728)를 구현해야 한다고 명세가 적습니다.</p>
+<h2 id="MCP-보안-체크리스트는-무엇을-확인하나">MCP 보안 체크리스트는 무엇을 확인하나?</h2>
+<p>공식 보안 문서가 정리한 공격 유형마다 확인할 항목을 하나씩 뽑았습니다(<a href="https://modelcontextprotocol.io/specification/latest/basic/security_best_practices" rel="noopener">MCP 보안 권고</a>, 2026-12-14).</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>확인할 것</th><th>공식 문서의 근거</th></tr></thead><tbody><tr><td>서버가 받은 토큰이 자기 앞으로 발급된 것인지 검증하나</td><td>토큰 패스스루(token passthrough): 다른 서비스용 토큰을 받으면 OAuth 보안 경계가 깨짐</td></tr><tr><td>권한을 필요한 범위로 좁혔나</td><td>범위 최소화(scope minimization): files:*·db:*·admin:* 같은 넓은 권한이 한꺼번에 요청되면 피해 범위가 커짐</td></tr><tr><td>상태 핸들을 인증처럼 쓰지 않나</td><td>상태 핸들 탈취: 서버는 핸들을 가졌다는 사실만으로 인증 처리하면 안 됨</td></tr><tr><td>로컬 서버의 출처와 시작 명령을 확인했나</td><td>로컬 서버 침해: 설정에 악성 시작 명령이 들어가거나 서버 자체에 악성 코드가 있을 수 있음</td></tr><tr><td>도구 실행 전에 사람이 거부할 수 있나</td><td>도구 명세: 도구 호출을 거부할 수 있는 사람이 항상 중간에 있어야 함(SHOULD)</td></tr><tr><td>도구 설명(주석)을 믿어도 되나</td><td>도구 명세: 신뢰할 서버가 아닌 곳의 도구 주석은 신뢰하지 않아야 함(MUST)</td></tr></tbody></table></div>
+<p>도구 명세는 앱이 어떤 도구가 모델에 노출되는지 보여 주고, 도구가 호출될 때 표시를 남기고, 작업 전에 확인 창을 띄우도록 권합니다(<a href="https://modelcontextprotocol.io/specification/latest/server/tools" rel="noopener">MCP 도구 명세</a>, 2026-12-14). 로컬 서버 항목에는 DNS 리바인딩으로 localhost에 남은 서버에 접근하는 경우도 위험으로 적혀 있습니다.</p>
+<h2 id="대표-MCP-서버에는-무엇이-있나">대표 MCP 서버에는 무엇이 있나?</h2>
+<p>공식 저장소는 참조 서버 7개를 현재 목록으로 두고, 이전 참조 서버 여러 개는 보관(archived) 처리했습니다(<a href="https://github.com/modelcontextprotocol/servers" rel="noopener">MCP 서버 저장소</a>, 2026-12-14).</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>참조 서버</th><th>저장소 설명</th></tr></thead><tbody><tr><td>Everything</td><td>프롬프트·리소스·도구를 모두 갖춘 참조·테스트 서버</td></tr><tr><td>Fetch</td><td>웹 콘텐츠를 가져와 LLM이 쓰기 좋게 변환</td></tr><tr><td>Filesystem</td><td>접근 제어를 설정할 수 있는 안전한 파일 작업</td></tr><tr><td>Git</td><td>Git 저장소 읽기·검색·조작 도구</td></tr><tr><td>Memory</td><td>지식 그래프 기반 영구 기억</td></tr><tr><td>Sequential Thinking</td><td>생각 순서를 나눠 푸는 동적 문제 해결</td></tr><tr><td>Time</td><td>시간과 시간대 변환</td></tr></tbody></table></div>
+<p>보관 목록에는 GitHub, GitLab, Google Drive, PostgreSQL, Slack, SQLite 등이 있습니다.</p>
+<p>예를 들어 Slack 서버는 젠코더(Zencoder)가 관리한다고 저장소가 적습니다.</p>
+<p>저장소는 TypeScript 서버를 npx로, Python 서버를 uvx로 실행하는 예를 보여 줍니다.</p>
+<p>서버를 찾을 때는 <a href="https://registry.modelcontextprotocol.io/" rel="noopener">공식 MCP 레지스트리</a>도 있지만, 목록이 화면에서 채워져 이날 서버 수는 읽지 못했습니다.</p>
+<h2 id="도입-예시를-체크리스트로-점검하면">도입 예시를 체크리스트로 점검하면?</h2>
+<p>가상의 팀 사례에 위 체크리스트를 적용하면 열어야 할 권한과 막아야 할 권한이 나뉩니다. 아래는 공식 권고를 적용해 보는 편집부의 가상 예시입니다.</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>가상 사례</th><th>점검 결과</th><th>조치</th></tr></thead><tbody><tr><td>개발팀이 Git 참조 서버를 로컬에 붙여 저장소를 읽힘</td><td>출처는 공식 저장소, 읽기 위주</td><td>쓰기 도구는 확인 창을 켠 뒤 사용</td></tr><tr><td>마케팅팀이 출처를 모르는 파일 서버를 설치하려 함</td><td>시작 명령과 제작자 <span class="label-unverified">미확인</span></td><td>설치 보류, 공식 저장소·레지스트리에서 같은 기능 검색</td></tr><tr><td>사내 챗봇이 원격 서버로 여러 DB에 접속</td><td>원격 서버, 여러 사용자</td><td>토큰이 그 서버 앞으로 발급됐는지, 사용자별 권한이 나뉘는지 확인</td></tr></tbody></table></div>
+<p>두 번째 사례처럼 출처가 불분명한 서버는 기능보다 설치 경로가 먼저 문제입니다.</p>
+<p>보안 문서는 로컬 서버가 클라이언트와 같은 컴퓨터에서 실행되는 프로그램이라, 샌드박스와 동의 절차가 없으면 클라이언트 권한으로 명령을 실행할 수 있다고 적습니다.</p>
+<p>세 번째 사례에서는 상태 핸들을 쓰는 서버라면, 핸들을 가진 사람이 원래 사용자인지 서버가 확인하는지도 봐야 합니다.</p>
+<p>권한 범위도 함께 봅니다.</p>
+<p>보안 문서는 서버가 지원 권한을 모두 공개하고 클라이언트가 이를 전부 요청하면, 넓은 권한을 가진 토큰 하나가 새어도 관계없는 도구나 데이터까지 접근할 수 있다고 설명합니다.</p>
+<p>그래서 사례마다 필요한 도구만 허용 목록에 두는 편이 안전합니다.</p>
+<h2 id="상황별로-어떤-MCP-구성이-맞나">상황별로 어떤 MCP 구성이 맞나?</h2>
+<p>아래는 위 공식 문서에서 나온 편집부의 제안이며, 정답이 아니라 시작점입니다.</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>상황</th><th>먼저 볼 구성</th><th>이유</th></tr></thead><tbody><tr><td>개인이 내 파일·저장소를 읽힘</td><td>stdio 로컬 서버, 읽기 전용 설정</td><td>Filesystem 서버는 접근 제어 설정 가능</td></tr><tr><td>사내 여러 명이 같은 원격 서버 사용</td><td>Streamable HTTP + OAuth</td><td>인증 명세가 HTTP 전송에 맞춰짐</td></tr><tr><td>외부 서비스 계정과 연결</td><td>토큰 대상(audience) 검증 확인</td><td>토큰 패스스루 방지</td></tr><tr><td>출처를 모르는 서버</td><td>설치 보류</td><td>로컬 서버 침해 위험</td></tr><tr><td>쓰기·삭제·결제 도구 포함</td><td>실행 전 사람 확인 필수</td><td>도구 호출 거부 권한 필요</td></tr></tbody></table></div>
+<h2 id="실무에서는-어떤-순서로-도입하나">실무에서는 어떤 순서로 도입하나?</h2>
+<p>작은 범위로 시작해 권한을 넓히는 순서가 공식 권고와 맞습니다.</p>
+<p>1. 연결할 업무 하나를 정하고, 그 업무에 필요한 서버 하나만 고릅니다.</p>
+<p>2. 서버의 출처(공식 저장소·공식 레지스트리·제작사)와 시작 명령을 확인합니다.</p>
+<p>3. 권한은 읽기 전용과 필요한 폴더·저장소로 좁힙니다.</p>
+<p>Filesystem 서버처럼 접근 제어를 설정할 수 있는 서버를 먼저 씁니다.</p>
+<p>4. 클라이언트에서 도구 실행 전 확인 창을 켜고, 어떤 도구가 호출됐는지 기록을 남깁니다.</p>
+<p>5. 원격 서버는 토큰이 그 서버 앞으로 발급됐는지 검증하는지, 상태 핸들을 인증처럼 쓰지 않는지 제작사 문서에서 확인합니다.</p>
+<p>6. 2주 동안 문제가 없으면 쓰기 도구를 하나씩 열고, 쓰지 않는 서버는 끕니다.</p>
+<p><u>서버를 많이 붙일수록 편해지는 만큼, 출처를 확인해야 할 대상도 같은 수만큼 늘어납니다.</u></p>
+<h2 id="현재까지-확인된-내용" class="sec-verified"><span class="label-verified">확인</span> 현재까지 <span class="label-verified">확인된</span> 내용</h2>
+<ul><li>MCP 공식 문서의 최신 명세 버전은 2026-07-28이며, 구조 문서는 호스트·클라이언트·서버 구조와 상태 없는 프로토콜이라고 적습니다(<a href="https://modelcontextprotocol.io/specification/latest/architecture" rel="noopener">MCP 구조</a>, 2026-12-14).</li><li>보안 문서는 이전 세션 하이재킹(Session Hijacking) 항목이 2025-11-25 버전에 있다고 안내합니다(<a href="https://modelcontextprotocol.io/specification/latest/basic/security_best_practices" rel="noopener">MCP 보안 권고</a>, 2026-12-14).</li><li>동적 클라이언트 등록(Dynamic Client Registration)은 지원 중단(deprecated)됐고 하위 호환용으로 남아 있다고 인증 명세가 적습니다(<a href="https://modelcontextprotocol.io/specification/latest/basic/authorization" rel="noopener">MCP 인증</a>, 2026-12-14).</li></ul>
+<h2 id="아직-확인하지-못한-것" class="sec-unverified"><span class="label-unverified">미확인</span> 아직 확인하지 못한 것</h2>
+<ul><li>공식 MCP 레지스트리에 등록된 서버 수: 목록이 화면에서 채워져 <span class="label-unverified">미확인</span>입니다.</li><li>클로드·챗GPT 등 각 클라이언트에서 도구 확인 창이 기본으로 켜져 있는지: 클라이언트별 설정 문서를 이번에 열지 않아 <span class="label-unverified">미확인</span>입니다.</li><li>보관 처리된 참조 서버의 후속 관리 주체: Slack 외에는 저장소 설명에서 확인하지 못해 <span class="label-unverified">미확인</span>입니다.</li></ul>
+<h2 id="참고-자료-1차-출처와-확인일">참고 자료: 1차 출처와 확인일</h2>
+<ul><li><a href="https://modelcontextprotocol.io/docs/getting-started/intro" rel="noopener">MCP 소개</a>, <a href="https://modelcontextprotocol.io/specification/latest/architecture" rel="noopener">MCP 구조</a>, <a href="https://modelcontextprotocol.io/specification/latest/basic/authorization" rel="noopener">MCP 인증</a>, <a href="https://modelcontextprotocol.io/specification/latest/basic/security_best_practices" rel="noopener">MCP 보안 권고</a>, <a href="https://modelcontextprotocol.io/specification/latest/server/tools" rel="noopener">MCP 도구 명세</a>, <a href="https://github.com/modelcontextprotocol/servers" rel="noopener">MCP 서버 저장소</a>, <a href="https://registry.modelcontextprotocol.io/" rel="noopener">공식 MCP 레지스트리</a>: 2026년 12월 14일 확인.</li></ul>
+<h2 id="누가-안내하나">누가 안내하나?</h2>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>누구</th><th>어떤 사람인지</th><th>왜 읽는지</th></tr></thead><tbody><tr><td>MCP 공식 문서·저장소</td><td>명세와 참조 서버를 공개하는 프로젝트</td><td>구조와 보안 권고의 기준입니다.</td></tr><tr><td>에이전트빅보드 편집부</td><td>공식 문서를 열어 항목별로 옮기는 편집 담당</td><td>서버를 팔지 않고 점검 항목만 정리합니다.</td></tr></tbody></table></div>
+<div class="faq-block"><h2 id="자주-묻는-질문">자주 묻는 질문</h2>
+<h3 id="MCP-서버는-무료로-쓸-수-있나요">MCP 서버는 무료로 쓸 수 있나요?</h3>
+<p>공식 저장소의 참조 서버는 공개돼 있고 npx·uvx로 실행합니다. 다만 연결하는 AI 앱의 요금제와 외부 서비스의 API 비용은 따로 들 수 있어, 각 서비스 요금을 확인해야 합니다.</p>
+<h3 id="MCP를-쓰면-AI가-내-컴퓨터-파일을-마음대로-고칠-수-있나요">MCP를 쓰면 AI가 내 컴퓨터 파일을 마음대로 고칠 수 있나요?</h3>
+<p>서버에 준 권한만큼 가능합니다. Filesystem 서버는 접근 제어를 설정할 수 있다고 저장소가 적고, 도구 명세는 사람이 도구 호출을 거부할 수 있어야 한다고 권합니다.</p>
+<h3 id="원격-MCP-서버는-로그인이-꼭-필요한가요">원격 MCP 서버는 로그인이 꼭 필요한가요?</h3>
+<p>명세는 인증을 선택 사항으로 두지만, HTTP 기반 전송에서는 OAuth 기반 인증 명세를 따르도록 권합니다. 개인 데이터가 오가는 서버라면 인증 여부를 먼저 확인해야 합니다.</p>
+<h3 id="MCP와-일반-API-연동은-무엇이-다른가요">MCP와 일반 API 연동은 무엇이 다른가요?</h3>
+<p>MCP는 AI 앱과 외부 시스템을 잇는 공통 규격이라, 한 번 만든 서버를 여러 AI 앱에서 쓸 수 있다고 공식 소개가 설명합니다. API는 서비스마다 연동 방식이 다릅니다.</p>
+</div>
+<h2 id="관련-글">관련 글</h2>
+<ul><li><a href="./article-ai-security-stocks-2026-12.html" rel="noopener">AI 보안 위협과 미국 보안주: 양자내성 암호와 실적</a></li><li><a href="./article-ai-chat-training-off-2026-12.html" rel="noopener">챗GPT 클로드 학습 끄기: 내 대화가 AI 학습에 쓰이지 않게 설정하는 법</a></li><li><a href="./article-openai-agent-builder-shutdown-2026-11.html" rel="noopener">오픈AI 에이전트 빌더 2026년 11월 30일 종료, 옮길 곳과 남는 기능</a></li></ul>
+      <p class="closing-q"><strong>지금 연결하려는 MCP 서버는 내 컴퓨터에서 도는 로컬 서버인가요, 아니면 인터넷 너머의 원격 서버인가요?</strong></p>
+      <p class="updated"><time datetime="2026-12-14T16:51:00+09:00">마지막 업데이트: 2026-12-14 16:51 KST</time></p>
+      <p class="ai-disclosure">AI 도구로 자료 수집과 초안 작성을 돕고, 편집부가 공식 자료와 대조해 검수했습니다.</p>
+    </div>
+    <section class="article-trust" aria-labelledby="trust-title"><h2 id="trust-title">편집과 검토</h2><dl class="trust-list"><dt>편집</dt><dd><strong>에이전트빅보드 편집부</strong> · 익명으로 운영하는 편집팀입니다. 공식 자료와 원문을 대조해 직접 쓰고, 확인하지 못한 내용은 미확인으로 적습니다. <a href="./about.html">편집 방식</a> · <a href="./criteria.html">선별 기준</a></dd><dt>작성</dt><dd><time datetime="2026-12-14T16:51:00+09:00">2026-12-14 16:51 KST</time></dd><dt>검토일</dt><dd><time datetime="2026-12-14T16:51:00+09:00">2026-12-14 16:51 KST</time></dd><dt>정정 이력</dt><dd><p>정정한 내용이 없습니다.</p></dd><dt>정정 요청</dt><dd>사실과 다른 내용은 <a href="./contact.html">문의</a>로 알려 주시면 확인 후 고치고 이 칸에 기록합니다.</dd></dl></section>
+    </article></main>
+      
+    <aside class="drawer" data-drawer>
+      <h2>내 서랍</h2>
+      <p>담아 둔 사람과 아직 안 읽은 글을 이 기기에서만 모읍니다. 서버로 보내지 않습니다.</p>
+      <a class="btn-block" href="./my.html">서랍 열기</a>
+      <div class="drawer-stats">
+        <span><strong data-saved-count>0</strong>글</span>
+        <span><strong data-unread-count>0</strong>안 읽음</span>
+      </div>
+    </aside>
+    
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="tagline">에이전트빅보드 · 네임드 블로거 글, 고른 이유와 함께</p>
+      <nav>
+        <a href="./articles.html">심층 리포트</a>
+        <a href="./guides.html">가이드</a>
+        <a href="./about.html">소개</a>
+        <a href="./criteria.html">선정 기준</a>
+        <a href="./digests.html">오늘 읽을 글</a>
+        <a href="./privacy.html">개인정보</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./contact.html">문의</a>
+      </nav>
+      <p>공개 페이지에는 제목과 짧은 소개, 원문 링크, 그리고 에이전트빅보드가 직접 쓴 해설만 있습니다. 원문 전문은 올리지 않습니다. 현재 광고는 없으며, 향후 Google 애드센스 광고가 게재될 수 있습니다. 자세한 내용은 <a href="./privacy.html">개인정보처리방침</a>을 봅니다.</p>
+    </div>
+  </footer>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
