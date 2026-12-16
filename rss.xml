@@ -6,7 +6,15 @@
 <atom:link href="https://agentbigboard.com/rss.xml" rel="self" type="application/rss+xml"/>
 <description>에이전트빅보드 편집부가 직접 쓴 해설과 분류별 상시 가이드입니다. 검색 노출 대상 페이지만 담습니다.</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 16:51:00 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 16:52:00 +0900</lastBuildDate>
+<item>
+<title>n8n·Make·Zapier 비용 비교: 월 실행 건수별 요금·셀프호스팅</title>
+<link>https://agentbigboard.com/article-n8n-make-zapier-cost-2026-12.html</link>
+<guid isPermaLink="true">https://agentbigboard.com/article-n8n-make-zapier-cost-2026-12.html</guid>
+<pubDate>Mon, 14 Dec 2026 16:52:00 +0900</pubDate>
+<category>AI·테크</category>
+<description>n8n, Make, Zapier의 월 요금을 공식 요금 페이지로 비교하고, 같은 자동화를 돌릴 때 실행·크레딧·작업 단위가 어떻게 다르게 세어지는지 계산했습니다. n8n 셀프호스팅을 고를 기준도 공식 문서로 정리했습니다.</description>
+</item>
 <item>
 <title>MCP 도입 가이드: 구조와 보안 체크리스트, 대표 서버</title>
 <link>https://agentbigboard.com/article-mcp-guide-security-2026-12.html</link>
@@ -14,6 +22,14 @@
 <pubDate>Mon, 14 Dec 2026 16:51:00 +0900</pubDate>
 <category>AI·테크</category>
 <description>MCP(Model Context Protocol)의 호스트·클라이언트·서버 구조, 전송 방식과 인증 규칙, 공식 보안 문서가 짚는 공격 유형을 도입 전 체크리스트로 정리했습니다. 공식 저장소의 참조 서버 7개도 함께 적었습니다.</description>
+</item>
+<item>
+<title>맥 미니 로컬 LLM 메모리별 모델: M4와 2026년형 가격 비교</title>
+<link>https://agentbigboard.com/article-mac-mini-local-llm-memory-2026-12.html</link>
+<guid isPermaLink="true">https://agentbigboard.com/article-mac-mini-local-llm-memory-2026-12.html</guid>
+<pubDate>Mon, 07 Dec 2026 15:20:00 +0900</pubDate>
+<category>AI·테크</category>
+<description>맥 미니로 올라마·LM 스튜디오를 돌릴 때 16·24·32·64GB 메모리별로 올려 볼 모델 크기와 애플 공식 가격을 비교했습니다. 2026년 12월 애플 스토어 신품은 M6·M5 Pro이고, M4는 목록에 없습니다.</description>
 </item>
 <item>
 <title>AI 코딩 에이전트 요금 비교: 클로드 코드·코덱스·코파일럿 한도</title>

@@ -7,11 +7,19 @@
 자체 글은 공식 자료 링크를 함께 적고, 확인하지 못한 내용은 「미확인」으로 표시합니다. 투자 자문이 아닙니다.
 공식 주소: https://agentbigboard.com/  언어: 한국어(ko)  짧은 안내: https://agentbigboard.com/llms.txt
 
-## 자체 글 (18편, 최신순)
+## 자체 글 (20편, 최신순)
+
+### [n8n·Make·Zapier 비용 비교: 월 실행 건수별 요금·셀프호스팅](https://agentbigboard.com/article-n8n-make-zapier-cost-2026-12.html)
+- 2026-12-14 · AI·테크
+- 요약: n8n, Make, Zapier의 월 요금을 공식 요금 페이지로 비교하고, 같은 자동화를 돌릴 때 실행·크레딧·작업 단위가 어떻게 다르게 세어지는지 계산했습니다. n8n 셀프호스팅을 고를 기준도 공식 문서로 정리했습니다.
 
 ### [MCP 도입 가이드: 구조와 보안 체크리스트, 대표 서버](https://agentbigboard.com/article-mcp-guide-security-2026-12.html)
 - 2026-12-14 · AI·테크
 - 요약: MCP(Model Context Protocol)의 호스트·클라이언트·서버 구조, 전송 방식과 인증 규칙, 공식 보안 문서가 짚는 공격 유형을 도입 전 체크리스트로 정리했습니다. 공식 저장소의 참조 서버 7개도 함께 적었습니다.
+
+### [맥 미니 로컬 LLM 메모리별 모델: M4와 2026년형 가격 비교](https://agentbigboard.com/article-mac-mini-local-llm-memory-2026-12.html)
+- 2026-12-07 · AI·테크
+- 요약: 맥 미니로 올라마·LM 스튜디오를 돌릴 때 16·24·32·64GB 메모리별로 올려 볼 모델 크기와 애플 공식 가격을 비교했습니다. 2026년 12월 애플 스토어 신품은 M6·M5 Pro이고, M4는 목록에 없습니다.
 
 ### [AI 코딩 에이전트 요금 비교: 클로드 코드·코덱스·코파일럿 한도](https://agentbigboard.com/article-ai-coding-agent-pricing-2026-12.html)
 - 2026-12-07 · AI·테크
