@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="sATEfTNDdsAA3GR6Jzs2jaLGeAOemjr-Lnn2Npl2b-c">
+  <meta name="naver-site-verification" content="8513fb49a41ecbf1fe2b807b5bea7cb23cbbb227">
+  <title>RAG 롱컨텍스트 선택 기준: 정확도·비용·지연시간 비교 — 에이전트빅보드</title>
+  <meta name="description" content="문서를 검색해 넣는 RAG와 문서를 통째로 넣는 롱컨텍스트를 논문 결과와 클로드·제미나이 공식 요금으로 비교했습니다. 15만 토큰 문서에 100번 묻는 예시에서 캐싱 없는 통째 입력은 30달러, 캐싱은 약 2달러였습니다.">
+  <meta name="robots" content="index, follow, max-snippet:-1">
+  <link rel="canonical" href="https://agentbigboard.com/article-rag-vs-long-context-2026-12.html">
+  <link rel="alternate" hreflang="ko" href="https://agentbigboard.com/article-rag-vs-long-context-2026-12.html">
+  <link rel="alternate" hreflang="x-default" href="https://agentbigboard.com/article-rag-vs-long-context-2026-12.html">
+  <link rel="alternate" type="application/rss+xml" title="에이전트빅보드 자체 해설" href="https://agentbigboard.com/rss.xml">
+  <meta property="og:title" content="RAG 롱컨텍스트 선택 기준: 정확도·비용·지연시간 비교 — 에이전트빅보드">
+  <meta property="og:description" content="문서를 검색해 넣는 RAG와 문서를 통째로 넣는 롱컨텍스트를 논문 결과와 클로드·제미나이 공식 요금으로 비교했습니다. 15만 토큰 문서에 100번 묻는 예시에서 캐싱 없는 통째 입력은 30달러, 캐싱은 약 2달러였습니다.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="에이전트빅보드">
+  <meta property="og:url" content="https://agentbigboard.com/article-rag-vs-long-context-2026-12.html">
+  <meta property="og:image" content="https://agentbigboard.com/assets/og.png">
+  <meta property="og:image:alt" content="에이전트빅보드">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RAG 롱컨텍스트 선택 기준: 정확도·비용·지연시간 비교 — 에이전트빅보드">
+  <meta name="twitter:description" content="문서를 검색해 넣는 RAG와 문서를 통째로 넣는 롱컨텍스트를 논문 결과와 클로드·제미나이 공식 요금으로 비교했습니다. 15만 토큰 문서에 100번 묻는 예시에서 캐싱 없는 통째 입력은 30달러, 캐싱은 약 2달러였습니다.">
+  <meta name="twitter:image" content="https://agentbigboard.com/assets/og.png">
+  <link rel="icon" href="https://agentbigboard.com/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="https://agentbigboard.com/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="application/ld+json">[{"@type":"Organization","@id":"https://agentbigboard.com/#organization","name":"에이전트빅보드","alternateName":"AgentBigBoard","url":"https://agentbigboard.com/","logo":{"@type":"ImageObject","url":"https://agentbigboard.com/favicon-512.png","width":512,"height":512},"description":"네이버 블로그와 해외 개인·공식 블로그에서 고른 사람의 글을 제목·소개·원문 링크로 모았습니다. 누구를 왜 골랐는지도 공개합니다.","inLanguage":"ko","sameAs":["https://github.com/kabarunnie/agentbigboard-site"]},{"@type":"WebSite","@id":"https://agentbigboard.com/#website","name":"에이전트빅보드","alternateName":"agentbigboard","url":"https://agentbigboard.com/","description":"네이버 블로그와 해외 개인·공식 블로그에서 고른 사람의 글을 제목·소개·원문 링크로 모았습니다. 누구를 왜 골랐는지도 공개합니다.","inLanguage":"ko","publisher":{"@id":"https://agentbigboard.com/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://agentbigboard.com/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"에이전트빅보드","item":"https://agentbigboard.com/"},{"@type":"ListItem","position":2,"name":"자체 해설","item":"https://agentbigboard.com/articles.html"},{"@type":"ListItem","position":3,"name":"RAG 롱컨텍스트 선택 기준: 정확도·비용·지연시간 비교","item":"https://agentbigboard.com/article-rag-vs-long-context-2026-12.html"}]},{"@type":"Article","headline":"RAG 롱컨텍스트 선택 기준: 정확도·비용·지연시간 비교","description":"문서를 검색해 넣는 RAG와 문서를 통째로 넣는 롱컨텍스트를 논문 결과와 클로드·제미나이 공식 요금으로 비교했습니다. 15만 토큰 문서에 100번 묻는 예시에서 캐싱 없는 통째 입력은 30달러, 캐싱은 약 2달러였습니다.","url":"https://agentbigboard.com/article-rag-vs-long-context-2026-12.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://agentbigboard.com/article-rag-vs-long-context-2026-12.html"},"inLanguage":"ko","isAccessibleForFree":true,"author":{"@type":"Organization","name":"에이전트빅보드 편집부","url":"https://agentbigboard.com/about.html"},"publisher":{"@type":"Organization","@id":"https://agentbigboard.com/#organization","name":"에이전트빅보드","url":"https://agentbigboard.com/","logo":{"@type":"ImageObject","url":"https://agentbigboard.com/favicon-512.png","width":512,"height":512}},"image":"https://agentbigboard.com/assets/og.png","datePublished":"2026-12-07T16:50:00+09:00","dateModified":"2026-12-14T17:05:00+09:00"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"RAG의 단점은 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"검색이 엉뚱한 조각을 가져오면 답도 틀립니다. 그래서 검색 품질을 따로 재고 개선하는 일이 필요합니다."}},{"@type":"Question","name":"파인튜닝과 RAG는 무엇이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"파인튜닝은 모델 가중치 자체를 바꾸고, RAG는 가중치는 그대로 둔 채 답할 때 외부 문서를 찾아 붙입니다. 자주 바뀌는 지식에는 RAG가 고치기 쉽습니다."}},{"@type":"Question","name":"롱컨텍스트 모델이 있으면 RAG는 필요 없나요?","acceptedAnswer":{"@type":"Answer","text":"문서가 작고 고정돼 있으면 없어도 됩니다. 문서가 크거나 매일 바뀌면 여전히 검색 단계가 비용을 줄입니다."}},{"@type":"Question","name":"프롬프트 캐싱은 얼마나 싸지나요?","acceptedAnswer":{"@type":"Answer","text":"클로드 소네트 5.5 기준으로 캐시 읽기는 100만 토큰당 0.10달러로, 기본 입력 2달러의 20분의 1입니다."}}]}]</script>
+  <script>
+    (function () {
+      var h = location.hostname;
+      if (h !== 'agentbigboard.com' && h !== 'www.agentbigboard.com') return;  // 로컬·미리보기·터널 방문은 GA에 보내지 않음
+      var s = document.createElement("script"); s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=G-GFBK8J322P"; document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-GFBK8J322P');
+    })();
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2019101622583347" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-2019101622583347">
+</head>
+<body>
+  
+  <header class="top">
+    <a class="logo" href="/" aria-label="에이전트빅보드"><span class="wordmark">에이전트<span class="wm-accent">빅보드</span></span></a>
+    <div class="top-actions">
+      <a class="top-link" href="./articles.html">심층 리포트</a>
+      <button type="button" class="icon-btn" id="searchBtn">검색</button>
+      <button type="button" class="icon-btn" id="themeBtn">어둡게</button>
+    </div>
+  </header>
+  <div class="search-panel" id="searchPanel" hidden>
+    <form id="searchForm" class="search" role="search" action="/" method="get">
+      <label class="sr-only" for="q">검색</label>
+      <input id="q" name="q" type="search" placeholder="사람이나 글 제목을 찾습니다" autocomplete="off">
+    </form>
+  </div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">에이전트빅보드</a> <span>/</span> <a href="./articles.html">자체 해설</a> <span>/</span> <a href="./article-rag-vs-long-context-2026-12.html">RAG 롱컨텍스트 선택 기준: 정확도·비용·지연시간 비교</a></nav>
+    <div class="layout">
+      <main class="main"><article class="article page"><p class="meta"><span>에이전트빅보드 편집부</span> · <time datetime="2026-12-07T16:50:00+09:00">2026-12-07 16:50 KST</time> · AI·테크</p><h1>RAG 롱컨텍스트 선택 기준: 정확도·비용·지연시간 비교</h1>
+    <div class="prose lead-block answer-lead"><p><strong>RAG와 롱컨텍스트는 문서 규모와 질문 빈도에 따라 고르는 것이 기본입니다.</strong> 문서가 20만 토큰 아래이고 자주 바뀌지 않으면 통째 입력에 캐싱을 더하는 쪽이 단순하고, 그보다 크거나 자주 바뀌면 검색 증강 생성(RAG)이 비용과 정확도 모두에서 유리한 경우가 많습니다.</p>
+<p>이 글은 공개 논문 결과와 앤트로픽(Anthropic)·구글(Google)의 2026년 12월 14일 공식 요금으로 그 기준을 정리했습니다.</p></div>
+    
+    <section class="key-box" aria-labelledby="key-box-title"><h2 id="key-box-title">세 줄로 읽기</h2><ol class="takeaways" aria-label="세 줄"><li><span class="n">1</span><span>15만 토큰 문서에 100번 묻는 계산 예시에서, 캐싱 없는 통째 입력은 30달러였고 1시간 캐시를 쓰면 약 2.09달러였습니다.</span></li><li><span class="n">2</span><span>긴 입력 한가운데 있는 정보는 덜 쓰인다는 연구가 있어, 컨텍스트 창이 크다는 사실만으로 정확도를 보장하지 않습니다.</span></li><li><span class="n">3</span><span>요금표에는 일정 길이를 넘으면 단가가 2~5배 뛰는 구간이 있어, 문서 길이가 곧 비용 구조를 바꿉니다.</span></li></ol></section>
+    <nav class="toc" aria-label="목차"><p class="toc-label">이 글의 차례</p><ol><li><a href="#RAG와-롱컨텍스트는-무엇이-다른가">RAG와 롱컨텍스트는 무엇이 다른가?</a></li><li><a href="#정확도는-어느-쪽이-높은가">정확도는 어느 쪽이 높은가?</a></li><li><a href="#비용은-얼마나-차이-나나">비용은 얼마나 차이 나나?</a></li><li><a href="#지연시간은-어떻게-달라지나">지연시간은 어떻게 달라지나?</a></li><li><a href="#상황별로-무엇을-고르나">상황별로 무엇을 고르나?</a></li><li><a href="#실무에서는-어떤-순서로-정하나">실무에서는 어떤 순서로 정하나?</a></li><li><a href="#현재까지-확인된-내용">현재까지 확인된 내용</a></li><li><a href="#아직-확인하지-못한-것">아직 확인하지 못한 것</a></li><li><a href="#누가-안내하나">누가 안내하나?</a></li><li><a href="#자주-묻는-질문">자주 묻는 질문</a></li><li><a href="#참고-자료">참고 자료</a></li><li><a href="#관련-글">관련 글</a></li></ol></nav>
+    <div class="prose article-body">
+      
+      <h2 id="RAG와-롱컨텍스트는-무엇이-다른가">RAG와 롱컨텍스트는 무엇이 다른가?</h2>
+<p>RAG는 질문할 때마다 관련 문서 조각을 찾아 넣고, 롱컨텍스트는 문서 전체를 한 번에 넣습니다.</p>
+<p>RAG라는 이름을 붙인 2020년 논문은 모델 가중치에 저장된 지식(파라메트릭 메모리)과 위키백과 검색 색인(비파라메트릭 메모리)을 합친 구조로 정의했습니다.</p>
+<p>같은 논문은 기존 모델이 답의 출처를 대거나 지식을 새로 고치는 데 한계가 있다고 지적했습니다(<a href="https://arxiv.org/abs/2005.11401" rel="noopener">RAG 논문</a>).</p>
+<p>실제로 RAG를 만들려면 문서를 조각으로 자르고, 조각을 벡터로 바꾸는 임베딩을 만들고, 질문과 가까운 조각을 찾는 검색기를 붙여야 합니다. 논문도 검색 색인과 학습된 검색기를 함께 쓰는 구조였습니다.</p>
+<p>롱컨텍스트는 이런 검색 단계 없이 모델의 입력 창에 자료를 모두 담는 방식입니다. 만들기는 쉽지만, 입력이 길어질수록 요금과 처리 시간이 함께 늘어납니다.</p>
+<h2 id="정확도는-어느-쪽이-높은가">정확도는 어느 쪽이 높은가?</h2>
+<p>연구 결과는 &#x27;둘을 섞을 때 가장 낫다&#x27;에 가깝습니다.</p>
+<p>넬슨 리우(Nelson F. Liu) 등 연구진의 「중간에서 길을 잃다(Lost in the Middle)」 논문은 관련 정보가 입력의 처음이나 끝에 있을 때 성능이 가장 높고, 긴 입력의 한가운데 있으면 크게 떨어진다고 밝혔습니다.</p>
+<p>롱컨텍스트용으로 만든 모델도 마찬가지였다고 적었습니다(<a href="https://arxiv.org/abs/2307.03172" rel="noopener">Lost in the Middle</a>).</p>
+<p>펑 쉬(Peng Xu) 등 연구진은 4K 창에 단순 검색을 붙인 모델이 16K로 늘린 모델과 비슷한 성능을 내면서 계산량은 훨씬 적었다고 보고했습니다.</p>
+<p>또 창 크기와 상관없이 검색을 붙이면 성능이 올랐고, 32K 창에 검색을 붙인 라마 2(Llama 2) 70B가 검색 없는 같은 모델보다 성능이 높고 생성도 빨랐으며, 아홉 개 긴 문서 과제 평균에서 GPT-3.5-turbo-16k보다 높았다고 적었습니다(<a href="https://arxiv.org/abs/2310.03025" rel="noopener">Retrieval meets Long Context</a>, ICLR 2024). <u>컨텍스트 창이 크다는 것과 그 안의 정보를 잘 쓴다는 것은 다른 문제입니다.</u></p>
+<p>RAG의 약점은 검색이 틀리면 답도 틀린다는 점입니다.</p>
+<p>앤트로픽은 2024년 9월 19일 공개한 &#x27;맥락 검색(Contextual Retrieval)&#x27; 실험에서 상위 20개 조각 기준 검색 실패율을 5.7%에서 2.9%로(49% 감소), 재순위(reranking)를 더해 1.9%로(67% 감소) 낮췄다고 밝혔습니다(<a href="https://www.anthropic.com/news/contextual-retrieval" rel="noopener">앤트로픽 맥락 검색</a>). 방법은 문서를 자른 조각마다 그 조각이 문서 전체에서 어떤 내용인지 설명하는 50~100토큰짜리 문장을 앞에 붙인 뒤, 임베딩과 키워드 검색(BM25) 색인을 만드는 것입니다.</p>
+<p>조각만 떼어 놓으면 &#x27;이 회사&#x27;, &#x27;지난 분기&#x27;처럼 무엇을 가리키는지 모르는 문장이 생기는 문제를 줄이려는 전처리입니다.</p>
+<h2 id="비용은-얼마나-차이-나나">비용은 얼마나 차이 나나?</h2>
+<p>입력 토큰 수가 곧 비용이라, 같은 질문이라도 넣는 양에 따라 수십 배가 갈립니다. 아래는 2026년 12월 14일 공식 요금표에서 다시 확인해 옮긴 100만 토큰당 입력 가격입니다.</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>모델</th><th>기본 입력</th><th>긴 입력 구간</th><th>캐시 읽기</th></tr></thead><tbody><tr><td>클로드 소네트 5.5(Claude Sonnet 5.5)</td><td>2달러</td><td>구간 없음</td><td>0.10달러</td></tr><tr><td>클로드 하이쿠 5.5</td><td>10만 토큰 이하 0.10달러</td><td>10만 초과 0.50달러</td><td>0.01·0.05달러</td></tr><tr><td>제미나이 3.1 프로 프리뷰(Gemini 3.1 Pro Preview)</td><td>20만 토큰 이하 2달러</td><td>20만 초과 4달러</td><td>0.20·0.40달러(+보관료)</td></tr></tbody></table></div>
+<p>출처는 <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-caching" rel="noopener">앤트로픽 프롬프트 캐싱 문서</a>와 <a href="https://ai.google.dev/gemini-api/docs/pricing" rel="noopener">구글 제미나이 API 요금</a>입니다.</p>
+<p>앤트로픽은 캐시 쓰기를 5분 보관이면 기본 입력의 1.25배, 1시간 보관이면 2배로 받고, 제미나이는 캐시 보관료를 100만 토큰당 시간당 4.50달러로 적었습니다.</p>
+<p>다음은 편집부가 위 단가로 계산한 예시입니다. 15만 토큰짜리 문서 묶음에 클로드 소네트 5.5로 100번 질문하고, RAG는 질문마다 4,000토큰을 넣는다고 가정했습니다. 출력 비용은 세 방식이 같다고 보고 뺐습니다.</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>방식</th><th>계산</th><th>입력 비용(달러)</th></tr></thead><tbody><tr><td>통째 입력, 캐싱 없음</td><td>15만 × 100회 × 2달러</td><td>30.00</td></tr><tr><td>통째 입력 + 1시간 캐시</td><td>첫 쓰기 0.60 + 99회 읽기 1.485</td><td>약 2.09</td></tr><tr><td>RAG(질문당 4,000토큰)</td><td>4,000 × 100회 × 2달러</td><td>0.80(+임베딩·검색 비용)</td></tr></tbody></table></div>
+<p><u>캐싱만 켜도 통째 입력 비용이 약 14분의 1로 줄어, RAG와의 차이가 크게 좁혀집니다.</u> 다만 1시간 안에 다음 질문이 없으면 캐시가 사라져 다시 쓰기 비용이 듭니다.</p>
+<p>긴 입력 구간도 계산에 넣어야 합니다.</p>
+<p>같은 15만 토큰을 제미나이 3.1 프로 프리뷰에 넣으면 질문 1번에 0.30달러지만, 문서가 30만 토큰으로 늘면 단가가 4달러로 바뀌어 1번에 1.20달러가 됩니다.</p>
+<p>문서 양은 2배인데 비용은 4배입니다.</p>
+<p>클로드 하이쿠 5.5는 10만 토큰을 넘는 순간 입력 단가가 5배가 됩니다.</p>
+<p>이런 구간 바로 위에 걸리는 문서라면, 검색으로 입력을 구간 아래로 줄이는 것만으로 단가가 달라집니다.</p>
+<h3 id="질문이-적으면-어느-쪽이-싼가">질문이 적으면 어느 쪽이 싼가?</h3>
+<p>질문 수가 적을수록 캐시를 처음 만드는 비용의 비중이 커져, RAG와의 차이가 상대적으로 커집니다.</p>
+<p>앞 예시와 같은 조건(15만 토큰 문서, 클로드 소네트 5.5, RAG 질문당 4,000토큰)에서 질문 수만 바꾼 편집부 계산입니다.</p>
+<p>캐시는 1시간 보관 쓰기(100만 토큰당 4달러)를 한 번만 하고, 이후 질문은 모두 1시간 안에 이어진다고 가정했습니다.</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>질문 수</th><th>통째 입력 + 1시간 캐시(달러)</th><th>RAG 입력(달러)</th><th>캐시 방식 ÷ RAG</th></tr></thead><tbody><tr><td>10회</td><td>약 0.74</td><td>0.08</td><td>약 9.2배</td></tr><tr><td>100회</td><td>약 2.09</td><td>0.80</td><td>약 2.6배</td></tr><tr><td>1,000회</td><td>약 15.59</td><td>8.00</td><td>약 1.9배</td></tr></tbody></table></div>
+<p>10회에서는 캐시 쓰기 0.60달러가 전체의 대부분을 차지합니다.</p>
+<p>1,000회로 늘어도 캐시 읽기(100만 토큰당 0.10달러)가 RAG 입력보다 질문당 비싸서, 입력 비용만 보면 RAG가 계속 낮습니다.</p>
+<p><u>캐싱은 통째 입력의 비용을 크게 줄이지만, 입력 토큰 수만 놓고 보면 RAG보다 싸지지는 않습니다.</u> 대신 RAG에는 임베딩과 검색 인프라 비용, 구축 시간이 따로 들어 표의 차이만으로 방식을 정할 수는 없습니다.</p>
+<h3 id="질문이-띄엄띄엄-들어오면-캐시-비용은">질문이 띄엄띄엄 들어오면 캐시 비용은?</h3>
+<p>캐시가 살아 있는 시간 안에 다음 질문이 와야 읽기 요금이 적용되므로, 질문이 몰리는 정도가 비용을 바꿉니다.</p>
+<p>100번 질문이 하루 안에 몰리면 1시간 캐시를 한 번 쓰고 99번 읽어 약 2.09달러입니다.</p>
+<p>질문이 5일에 나뉘어 날마다 캐시를 새로 만들어야 하면, 쓰기 5회(5 × 0.60달러)와 읽기 95회(95 × 0.015달러)로 약 4.43달러가 됩니다.</p>
+<p>20일에 나뉘면 쓰기 20회와 읽기 80회로 약 13.20달러입니다.</p>
+<p>5분 보관 캐시는 쓰기 단가가 100만 토큰당 2.50달러로 낮지만, 질문 간격이 5분을 넘으면 매번 다시 써야 합니다. 사내 도우미처럼 업무 시간에 질문이 이어지는 서비스라면 1시간 캐시가 맞고, 하루에 몇 번만 묻는 용도라면 캐시 효과가 줄어듭니다.</p>
+<h3 id="문서가-자주-바뀌면-어떻게-되나">문서가 자주 바뀌면 어떻게 되나?</h3>
+<p>문서가 바뀌면 캐시를 다시 써야 하므로, 갱신 횟수가 늘수록 통째 입력 + 캐싱의 비용이 올라갑니다. 한 달 1,000번 질문, 15만 토큰 문서 조건에서 문서 묶음이 통째로 교체되는 횟수별로 계산했습니다.</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>한 달 문서 교체</th><th>통째 입력 + 1시간 캐시(달러)</th><th>RAG 입력(달러)</th></tr></thead><tbody><tr><td>1회</td><td>약 15.58</td><td>8.00</td></tr><tr><td>4회</td><td>약 17.34</td><td>8.00</td></tr><tr><td>30회(매일)</td><td>약 32.55</td><td>8.00(+색인 갱신 비용)</td></tr></tbody></table></div>
+<p>RAG도 문서가 바뀌면 해당 조각을 다시 임베딩하고 색인을 고쳐야 하므로 비용이 0은 아닙니다. 다만 바뀐 문서만 처리하면 되는 구조라, 매일 일부만 바뀌는 지식 베이스에서는 전체를 다시 캐시에 쓰는 방식보다 갱신 부담이 작습니다.</p>
+<h3 id="같은-문서를-제미나이와-하이쿠에-넣으면">같은 문서를 제미나이와 하이쿠에 넣으면?</h3>
+<p>모델마다 캐시 요금 구조가 달라 같은 문서라도 결과가 다릅니다. 15만 토큰 문서에 하루 동안 100번 묻는 조건으로 계산했습니다.</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>모델</th><th>캐싱 없음 100회(달러)</th><th>캐싱 사용(달러)</th></tr></thead><tbody><tr><td>클로드 소네트 5.5</td><td>30.00</td><td>약 2.09(1시간 캐시)</td></tr><tr><td>클로드 하이쿠 5.5</td><td>7.50</td><td>약 0.89</td></tr><tr><td>제미나이 3.1 프로 프리뷰</td><td>30.00</td><td>약 19.47(24시간 보관료 포함)</td></tr></tbody></table></div>
+<p>하이쿠 5.5는 15만 토큰이 10만 토큰 초과 구간에 걸려 입력 단가 0.50달러, 1시간 캐시 쓰기 1달러, 캐시 읽기 0.05달러를 적용했습니다.</p>
+<p>제미나이는 첫 입력 0.30달러, 캐시 읽기 99회 × 0.03달러, 보관료 0.15 × 4.50달러 × 24시간 = 16.20달러를 더했습니다.</p>
+<p>제미나이 보관료는 질문 수와 상관없이 보관 시간에 비례해 붙어, 하루 종일 캐시를 두면 보관료가 비용의 대부분을 차지합니다.</p>
+<p>캐시를 필요한 시간대에만 두면 이 금액은 줄어듭니다.</p>
+<h2 id="지연시간은-어떻게-달라지나">지연시간은 어떻게 달라지나?</h2>
+<p>입력이 길수록 첫 답이 늦어지고, RAG는 검색 단계만큼 시간이 더 듭니다.</p>
+<p>앤트로픽은 프롬프트 캐싱을 비용과 지연을 함께 줄이는 기능으로 소개했고, 캐시 적중분은 요청 한도(rate limit)에서 차감하지 않는다고 적었습니다(위 캐싱 문서). 맥락 검색 실험에서는 재순위 단계가 정확도를 올리는 대신 지연시간과 비용을 늘린다고 따로 밝혔습니다.</p>
+<p>펑 쉬 등의 논문 결과처럼 검색으로 입력을 줄이면 생성이 빨라지는 경우도 있습니다. 실제 밀리초 단위 차이는 모델·문서·인프라에 따라 달라, 이 글은 수치를 내지 않았습니다.</p>
+<h2 id="상황별로-무엇을-고르나">상황별로 무엇을 고르나?</h2>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>상황</th><th>먼저 볼 방식</th><th>근거</th></tr></thead><tbody><tr><td>계약서·보고서 몇 편, 20만 토큰 미만</td><td>통째 입력 + 캐싱</td><td>앤트로픽이 약 500쪽 이하는 통째 입력을 권함</td></tr><tr><td>같은 문서에 질문이 몰리는 사내 도우미</td><td>통째 입력 + 1시간 캐시</td><td>캐시 읽기가 기본 입력의 10분의 1 이하</td></tr><tr><td>수천 개 문서, 매일 바뀌는 지식</td><td>RAG</td><td>문서 전체를 매번 넣을 수 없음</td></tr><tr><td>답마다 출처 문서를 보여 줘야 함</td><td>RAG</td><td>찾은 조각을 출처로 붙이기 쉬움</td></tr><tr><td>긴 문서 한가운데 근거가 흩어짐</td><td>RAG + 긴 창</td><td>두 방식을 섞은 쪽이 성능이 높았음</td></tr></tbody></table></div>
+<p>첫 줄의 기준은 앤트로픽이 지식 베이스가 20만 토큰(약 500쪽) 미만이면 RAG 없이 전체를 프롬프트에 넣어도 된다고 쓴 대목입니다(위 맥락 검색 글).</p>
+<h2 id="실무에서는-어떤-순서로-정하나">실무에서는 어떤 순서로 정하나?</h2>
+<p>첫째, 넣을 문서 전체를 토큰으로 세고, 한 달 질문 수와 문서 갱신 주기를 적습니다.</p>
+<p>둘째, 후보로 고른 방식을 실제로 붙여 시험합니다.</p>
+<p>셋째, 실제 질문 50~100개로 정답률을 재고, 틀린 답이 검색 실패인지 긴 입력 속 누락인지 나눠 봅니다.</p>
+<p>이때 근거가 입력의 앞·중간·끝 어디에 있었는지 함께 적으면, 위치 효과가 내 문서에서도 나타나는지 확인할 수 있습니다.</p>
+<p>마지막으로 위 표 방식대로 월 비용을 계산해 둘 중 하나를 고르거나 섞습니다.</p>
+<h2 id="현재까지-확인된-내용" class="sec-verified"><span class="label-verified">확인</span> 현재까지 <span class="label-verified">확인된</span> 내용</h2>
+<ul><li>정확도 관련 결과는 RAG·Lost in the Middle·Retrieval meets Long Context 논문 초록과 앤트로픽 실험 글 기준입니다.</li><li>단가와 캐시 배율은 2026년 12월 14일 앤트로픽·구글 공식 요금 문서 기준입니다.</li></ul>
+<h2 id="아직-확인하지-못한-것" class="sec-unverified"><span class="label-unverified">미확인</span> 아직 확인하지 못한 것</h2>
+<ul><li>비용 예시의 질문당 4,000토큰, 질문 수, 질문 간격, 문서 교체 횟수는 계산용 가정이며, 실제 서비스 측정값이 아닙니다.</li><li>임베딩 생성과 벡터 검색 인프라 비용은 업체마다 달라 예시에 넣지 않았습니다.</li><li>2026년 최신 모델로 Lost in the Middle 실험을 다시 한 공식 결과는 찾지 못했습니다.</li></ul>
+<h2 id="누가-안내하나">누가 안내하나?</h2>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>누구</th><th>어떤 사람인지</th><th>왜 읽는지</th></tr></thead><tbody><tr><td>RAG·Lost in the Middle·Retrieval meets Long Context 연구진</td><td>검색 증강과 긴 입력을 실험한 연구자</td><td>정확도 비교의 1차 근거</td></tr><tr><td>앤트로픽</td><td>클로드 개발사</td><td>캐싱 배율과 맥락 검색 실험</td></tr><tr><td>구글</td><td>제미나이 개발사</td><td>긴 입력 구간 요금</td></tr><tr><td>에이전트빅보드 편집부</td><td>원문을 열어 확인일을 적는 편집 담당</td><td>같은 조건의 비용 예시를 직접 계산</td></tr></tbody></table></div>
+<div class="faq-block"><h2 id="자주-묻는-질문">자주 묻는 질문</h2>
+<h3 id="RAG의-단점은-무엇인가요">RAG의 단점은 무엇인가요?</h3>
+<p>검색이 엉뚱한 조각을 가져오면 답도 틀립니다. 그래서 검색 품질을 따로 재고 개선하는 일이 필요합니다.</p>
+<h3 id="파인튜닝과-RAG는-무엇이-다른가요">파인튜닝과 RAG는 무엇이 다른가요?</h3>
+<p>파인튜닝은 모델 가중치 자체를 바꾸고, RAG는 가중치는 그대로 둔 채 답할 때 외부 문서를 찾아 붙입니다. 자주 바뀌는 지식에는 RAG가 고치기 쉽습니다.</p>
+<h3 id="롱컨텍스트-모델이-있으면-RAG는-필요-없나요">롱컨텍스트 모델이 있으면 RAG는 필요 없나요?</h3>
+<p>문서가 작고 고정돼 있으면 없어도 됩니다. 문서가 크거나 매일 바뀌면 여전히 검색 단계가 비용을 줄입니다.</p>
+<h3 id="프롬프트-캐싱은-얼마나-싸지나요">프롬프트 캐싱은 얼마나 싸지나요?</h3>
+<p>클로드 소네트 5.5 기준으로 캐시 읽기는 100만 토큰당 0.10달러로, 기본 입력 2달러의 20분의 1입니다.</p>
+</div>
+<h2 id="참고-자료" class="sec-sources">참고 자료</h2>
+<ul class="source-list"><li>RAG·Lost in the Middle·Retrieval meets Long Context 논문, 앤트로픽 맥락 검색 글과 프롬프트 캐싱 문서, 구글 제미나이 API 요금은 본문 문장과 표 옆 링크를 따릅니다(확인일 2026년 12월 14일).</li></ul>
+<h2 id="관련-글">관련 글</h2>
+<ul><li><a href="./article-gemini-4-neon-2026-11.html" rel="noopener">제미나이 4 네온 가격과 성능, 100만 토큰당 3달러에 지능 지수 61점</a></li><li><a href="./article-claude-start-free-2026-12.html" rel="noopener">클로드 처음 쓰는 법: 가입부터 파일 올리기, 무료 한도까지</a></li><li><a href="./article-chatgpt-vs-claude-choose-2026-12.html" rel="noopener">챗GPT 클로드 차이: 무료 한도와 월 20달러 요금, 상황별로 고르는 법</a></li></ul>
+      <p class="closing-q"><strong>지금 AI에 넣는 사내 문서가 모두 합쳐 몇 토큰인지 세어 본 적이 있나요?</strong></p>
+      <p class="updated"><time datetime="2026-12-14T17:05:00+09:00">마지막 업데이트: 2026-12-14 17:05 KST</time></p>
+      <p class="ai-disclosure">AI 도구로 자료 수집과 초안 작성을 돕고, 편집부가 공식 자료와 대조해 검수했습니다.</p>
+    </div>
+    <section class="article-trust" aria-labelledby="trust-title"><h2 id="trust-title">편집과 검토</h2><dl class="trust-list"><dt>편집</dt><dd><strong>에이전트빅보드 편집부</strong> · 익명으로 운영하는 편집팀입니다. 공식 자료와 원문을 대조해 직접 쓰고, 확인하지 못한 내용은 미확인으로 적습니다. <a href="./about.html">편집 방식</a> · <a href="./criteria.html">선별 기준</a></dd><dt>작성</dt><dd><time datetime="2026-12-07T16:50:00+09:00">2026-12-07 16:50 KST</time></dd><dt>검토일</dt><dd><time datetime="2026-12-14T16:50:00+09:00">2026-12-14 16:50 KST</time></dd><dt>정정 이력</dt><dd><ul class="corrections"><li><time datetime="2026-12-14T00:00:00+09:00">2026-12-14</time> 클로드·제미나이 공식 요금을 다시 확인해 확인일을 고쳤고, 질문 수·질문 간격·문서 갱신 횟수에 따른 비용 예시를 보강했습니다.</li></ul></dd><dt>정정 요청</dt><dd>사실과 다른 내용은 <a href="./contact.html">문의</a>로 알려 주시면 확인 후 고치고 이 칸에 기록합니다.</dd></dl></section>
+    </article></main>
+      
+    <aside class="drawer" data-drawer>
+      <h2>내 서랍</h2>
+      <p>담아 둔 사람과 아직 안 읽은 글을 이 기기에서만 모읍니다. 서버로 보내지 않습니다.</p>
+      <a class="btn-block" href="./my.html">서랍 열기</a>
+      <div class="drawer-stats">
+        <span><strong data-saved-count>0</strong>글</span>
+        <span><strong data-unread-count>0</strong>안 읽음</span>
+      </div>
+    </aside>
+    
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="tagline">에이전트빅보드 · 네임드 블로거 글, 고른 이유와 함께</p>
+      <nav>
+        <a href="./articles.html">심층 리포트</a>
+        <a href="./guides.html">가이드</a>
+        <a href="./about.html">소개</a>
+        <a href="./criteria.html">선정 기준</a>
+        <a href="./digests.html">오늘 읽을 글</a>
+        <a href="./privacy.html">개인정보</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./contact.html">문의</a>
+      </nav>
+      <p>공개 페이지에는 제목과 짧은 소개, 원문 링크, 그리고 에이전트빅보드가 직접 쓴 해설만 있습니다. 원문 전문은 올리지 않습니다. 현재 광고는 없으며, 향후 Google 애드센스 광고가 게재될 수 있습니다. 자세한 내용은 <a href="./privacy.html">개인정보처리방침</a>을 봅니다.</p>
+    </div>
+  </footer>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

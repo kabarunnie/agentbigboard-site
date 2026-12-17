@@ -24,6 +24,22 @@
 <description>MCP(Model Context Protocol)의 호스트·클라이언트·서버 구조, 전송 방식과 인증 규칙, 공식 보안 문서가 짚는 공격 유형을 도입 전 체크리스트로 정리했습니다. 공식 저장소의 참조 서버 7개도 함께 적었습니다.</description>
 </item>
 <item>
+<title>RAG 롱컨텍스트 선택 기준: 정확도·비용·지연시간 비교</title>
+<link>https://agentbigboard.com/article-rag-vs-long-context-2026-12.html</link>
+<guid isPermaLink="true">https://agentbigboard.com/article-rag-vs-long-context-2026-12.html</guid>
+<pubDate>Mon, 07 Dec 2026 16:50:00 +0900</pubDate>
+<category>AI·테크</category>
+<description>문서를 검색해 넣는 RAG와 문서를 통째로 넣는 롱컨텍스트를 논문 결과와 클로드·제미나이 공식 요금으로 비교했습니다. 15만 토큰 문서에 100번 묻는 예시에서 캐싱 없는 통째 입력은 30달러, 캐싱은 약 2달러였습니다.</description>
+</item>
+<item>
+<title>클라우드 GPU 가격 비교: H100 시간당 단가와 파인튜닝 비용</title>
+<link>https://agentbigboard.com/article-cloud-gpu-price-finetune-2026-12.html</link>
+<guid isPermaLink="true">https://agentbigboard.com/article-cloud-gpu-price-finetune-2026-12.html</guid>
+<pubDate>Mon, 07 Dec 2026 16:10:00 +0900</pubDate>
+<category>AI·테크</category>
+<description>런팟·람다·AWS·구글 클라우드의 H100·A100·B200 시간당 공식 단가를 GPU 1장 기준으로 맞춰 비교하고, QLoRA 논문의 24시간 사례로 파인튜닝 비용을 계산했습니다. H100 1장은 런팟 4.39달러가 가장 낮았습니다.</description>
+</item>
+<item>
 <title>맥 미니 로컬 LLM 메모리별 모델: M4와 2026년형 가격 비교</title>
 <link>https://agentbigboard.com/article-mac-mini-local-llm-memory-2026-12.html</link>
 <guid isPermaLink="true">https://agentbigboard.com/article-mac-mini-local-llm-memory-2026-12.html</guid>
