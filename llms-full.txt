@@ -7,7 +7,15 @@
 자체 글은 공식 자료 링크를 함께 적고, 확인하지 못한 내용은 「미확인」으로 표시합니다. 투자 자문이 아닙니다.
 공식 주소: https://agentbigboard.com/  언어: 한국어(ko)  짧은 안내: https://agentbigboard.com/llms.txt
 
-## 자체 글 (22편, 최신순)
+## 자체 글 (24편, 최신순)
+
+### [빅테크 AI 설비투자: MS·구글·메타·아마존 CapEx·클라우드 매출](https://agentbigboard.com/article-bigtech-ai-capex-2026-12.html)
+- 2026-12-14 · 주식
+- 요약: 마이크로소프트·알파벳·메타·아마존의 2026년 3분기 설비투자와 클라우드 매출을 SEC 8-K 원문으로 비교했습니다. 네 회사 모두 유형자산 구입이 전년보다 80% 이상 늘었고, 설비투자 정의는 회사마다 달랐습니다.
+
+### [AI 반도체 실적 읽는 법: 엔비디아·TSMC·SK하이닉스·삼성 HBM](https://agentbigboard.com/article-ai-semiconductor-earnings-2026-12.html)
+- 2026-12-14 · 주식
+- 요약: 엔비디아·TSMC·SK하이닉스·삼성전자의 2026년 3분기 실적을 SEC·IR 원문으로 비교하고, AI 반도체 밸류체인에서 매출·매출총이익률·공급 약정·설비투자를 어떤 순서로 읽는지 정리했습니다. 엔비디아 공급 약정은 3,900억 달러입니다.
 
 ### [n8n·Make·Zapier 비용 비교: 월 실행 건수별 요금·셀프호스팅](https://agentbigboard.com/article-n8n-make-zapier-cost-2026-12.html)
 - 2026-12-14 · AI·테크
