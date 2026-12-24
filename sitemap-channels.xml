@@ -327,7 +327,7 @@
 <priority>0.7</priority>
 <image:image>
 <image:loc>https://agentbigboard.com/static/avatars/aidailykr.jpg</image:loc>
-<image:title>AI 데일리 뉴스 채널</image:title>
+<image:title>aidailykr</image:title>
 </image:image>
 </url>
 <url>
@@ -348,7 +348,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-diatrain.html</loc>
-<lastmod>2026-12-22</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 <image:image>
@@ -358,7 +358,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-web3subin.html</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 <image:image>
@@ -438,7 +438,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-platum_rss.html</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 <image:image>
@@ -458,7 +458,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-besuccess_rss.html</loc>
-<lastmod>2026-12-22</lastmod>
+<lastmod>2026-12-23</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 <image:image>
@@ -908,7 +908,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-jean102.html</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 <image:image>
@@ -1004,7 +1004,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-adliber33.html</loc>
-<lastmod>2026-12-22</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 </url>
@@ -1096,7 +1096,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-hanabond.html</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 <image:image>
@@ -1116,7 +1116,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-HANA_Macro.html</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 <image:image>
@@ -1156,13 +1156,13 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-gaajur.html</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-cosreader.html</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 </url>
@@ -1186,7 +1186,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-ljh_0523.html</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 </url>
@@ -1240,7 +1240,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-gim_melting.html</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 </url>
@@ -1276,7 +1276,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-eungjung_.html</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 </url>
@@ -1318,7 +1318,7 @@
 </url>
 <url>
 <loc>https://agentbigboard.com/channel-toss_tech.html</loc>
-<lastmod>2026-12-22</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>daily</changefreq>
 <priority>0.7</priority>
 </url>
